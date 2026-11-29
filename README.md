@@ -22,9 +22,9 @@ The primary source corpus of **CTM I–III is Russian**. Later explicit methodol
 
 The developed result is a **vector profile**, not a single score or label.
 
-## Canonical Meta-Document v1.0
+## Canonical Meta-Document v1.1
 
-The project website publishes the complete **CANONICAL META-DOCUMENT v1.0** in six languages:
+The project website publishes the complete **CANONICAL META-DOCUMENT v1.1** in six languages:
 
 - English — original Final English Edition
 - Russian — authorized translation

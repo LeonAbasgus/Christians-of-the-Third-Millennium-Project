@@ -9,7 +9,7 @@ canonical: /exposition/
 
 A complete, accessible philosophical and theological reading of CTM I–III: 13 numbered sections, a glossary, source references, and critical discussion.
 
-Prepared with ChatGPT from the Russian primary corpus. This reader’s guide is distinct from the canonical corpus and the author’s Canonical Meta-Document. The revised Russian exposition is dated 14 November 2026. The five translations of this revision are machine-assisted drafts pending full review against the Russian text.
+Prepared with ChatGPT from the Russian primary corpus. This reader’s guide is distinct from the canonical corpus and the author’s Canonical Meta-Document. The revised Russian exposition is dated 14 November 2026. The five translations were revised paragraph by paragraph against the Russian original on 29 November 2026. The online pages and downloadable Word and PDF editions use the same reviewed text.
 
 - <a href="{{ '/exposition/ru/' | relative_url }}">Русский — Изложение и анализ</a> · <a href="{{ '/exposition/downloads/CTM_analysis_ru.pdf' | relative_url }}">PDF</a> · <a href="{{ '/exposition/downloads/CTM_analysis_ru.docx' | relative_url }}">Word</a>
 - <a href="{{ '/exposition/en/' | relative_url }}">English — Exposition and Analysis</a> · <a href="{{ '/exposition/downloads/CTM_analysis_en.pdf' | relative_url }}">PDF</a> · <a href="{{ '/exposition/downloads/CTM_analysis_en.docx' | relative_url }}">Word</a>
