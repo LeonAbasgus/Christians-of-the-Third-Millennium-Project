@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "exposition/analysis.el.md"
+      - "docs/exposition/el/index.html"
       - ".github/workflows/sync-greek-documents.yml"
   workflow_dispatch:
 permissions:
@@ -21,52 +23,80 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y libreoffice-writer fonts-dejavu-core
-          python -m pip install --quiet python-docx
-      - name: Correct existing Greek DOCX
+          python -m pip install --quiet python-docx pypdf
+      - name: Apply eight approved corrections to existing Greek Word document
         run: |
           python - <<'PY'
           from docx import Document
           from pathlib import Path
-          import json
           source = Path("docs/exposition/downloads/CTM_analysis_el.docx")
           doc = Document(source)
-          pairs = json.loads("[[\"η αποδοχή των συνεπειών της αλήθειας\",\"η προθυμία αποδοχής των συνεπειών της αλήθειας\"],[\"της ευθύνης του κακού\",\"της ευθύνης για το κακό\"],[\"καθένας αναγνωρίζει\",\"καθένας μπορεί να αναγνωρίσει\"],[\"Ο μεθοδολογικός μονοθεϊσμός συνδέει\",\"Ο μεθοδολογικός μονοθεϊσμός απαιτεί τη συσχέτιση\"],[\"την ολοκληρωτική διάλυση του προσώπου\",\"τη διάλυση του προσώπου στο πλαίσιο του ολοκληρωτισμού\"],[\"επιλύει έργο\",\"επιλύει ένα συγκεκριμένο πρόβλημα\"],[\"ανοίγει διαφορετικά ιστορικά εγχειρήματα\",\"ανοίγει τη δυνατότητα διαφορετικών ιστορικών εγχειρημάτων\"],[\"να έχει πρόσβαση και όμως να μην ενεργήσει\",\"να έχει πρόσβαση και όμως να αρνηθεί να ενεργήσει\"],[\"ποιος τη διορθώνει\",\"ποιος μπορεί να τη διορθώσει\"],[\"υποχρέωση συνεπειών\",\"υποχρέωση ανάληψης των συνεπειών\"],[\"ευθύνη συνεπειών\",\"ευθύνη για τις συνέπειες\"],[\"Η συγκέντρωση μπορεί\",\"Η συγκεντροποίηση μπορεί\"],[\"Το αντιστροφικό παράγει αντίθετο αποτέλεσμα\",\"Το αντιστροφικό παράγει αποτέλεσμα αντίθετο προς το δηλωμένο\"],[\"οργανισμός αναγνωρίζει δικαίωμα αναφοράς σφαλμάτων\",\"ένας οργανισμός δηλώνει ότι οι εργαζόμενοι έχουν το δικαίωμα να αναφέρουν σφάλματα\"],[\"να απαντά ο ίδιος στον Θεό\",\"να αποκτήσει την ικανότητα να απαντά ο ίδιος στον Θεό\"],[\"να συμβάλλει στην υποκειμενότητα\",\"να συμβάλλει στη διαμόρφωση της υποκειμενότητας\"],[\"οικείωση μεταδιδόμενης εμπειρίας σε νέες συνθήκες\",\"οικείωση μεταδιδόμενης εμπειρίας σε συνθήκες που έχουν αλλάξει\"],[\"η επάρκεια δεν διαγιγνώσκει ενέργεια του Αγίου Πνεύματος\",\"η επάρκεια δεν επιτρέπει τη διάγνωση της ενέργειας του Αγίου Πνεύματος\"],[\"διαμόρφωση της οντολογικής έντασης\",\"διαμόρφωση της έννοιας της οντολογικής έντασης\"],[\"ασαφείς κατηγορίες\",\"κατηγορίες που χρειάζονται αποσαφήνιση\"],[\"της αρχιτεκτονικής ανάλυσης\",\"της ανάλυσης της αρχιτεκτονικής του υποκειμένου\"],[\"Δεν εγγυάται νέα μορφή\",\"Δεν εγγυάται τη μετάβαση σε νέα μορφή\"],[\"που μεταμορφώνει το παρόν\",\"που μεταμορφώνει το μέτρο του παρόντος\"],[\"Η θεολογική ερμηνεία δεν γίνεται διάγνωση\",\"Η θεολογική ερμηνεία δεν μετατρέπεται σε διαγνωστική διαδικασία\"],[\"κριτικές κρίσεις\",\"κριτικές εκτιμήσεις\"],[\"Οι χριστιανικές λέξεις, τελετές και ιδιότητες του ανήκειν μπορεί να διατηρούνται\",\"Οι χριστιανικές λέξεις, οι τελετές και το χριστιανικό ανήκειν μπορεί να διατηρούνται\"],[\"Η αναγνώριση ενός σφάλματος και η συμφωνία να αλλάξει εξαιτίας του η πράξη\",\"Το να διαπιστώσει κανείς ένα σφάλμα και το να δεχθεί να αλλάξει εξαιτίας του τη δική του πράξη\"],[\"να βλέπει, διακρίνει, θέλει και πράττει\",\"να βλέπει, να διακρίνει, να θέλει και να πράττει\"],[\"Το Αναζητώντας την πνευματολογία\",\"Το άρθρο «Αναζητώντας την πνευματολογία»\"],[\"Ο δεύτερος και τρίτος τόμος\",\"Ο δεύτερος και ο τρίτος τόμος\"],[\"ο νέος αρχικός βηματισμός\",\"η νέα αρχή\"],[\"με διατήρηση προσώπου και διάκρισης Κτίστη και κτίσης\",\"με διατήρηση του προσώπου και της διάκρισης μεταξύ Κτίστη και κτίσης\"],[\"Η Δεύτερη ευθύνη διαμεσολαβημένη\",\"Η Δεύτερη αφορά την ευθύνη που διαμεσολαβείται\"],[\"θεωρεί τον εκσυγχρονισμό ως συνάντηση\",\"αντιλαμβάνεται τον εκσυγχρονισμό ως συνάντηση\"],[\"Η ανάλυση εξετάζει εναλλακτική ανασυγκρότηση και δηλώνει ποιο τεκμήριο θα επέβαλλε αλλαγή συμπεράσματος\",\"Η ανάλυση οφείλει να εξετάζει μια εναλλακτική ανασυγκρότηση και να δηλώνει ποιο τεκμήριο θα επέβαλλε την αλλαγή του συμπεράσματος\"],[\"να ανοιχθεί πληροφοριακή πρόσβαση\",\"να δοθεί πρόσβαση στην πληροφορία\"],[\"να διακρίνει, απαντά και αναλαμβάνει ευθύνη\",\"να διακρίνει, να απαντά και να αναλαμβάνει ευθύνη\"],[\"βοηθά ανάπτυξη\",\"συμβάλλει στην ανάπτυξη\"],[\"ένταση ύπαρξης και αξίωσης θεμελίωσής της\",\"ένταση μεταξύ της ύπαρξης και της αξίωσης θεμελίωσής της\"],[\"Οντολογική στάση. Ανάδειξη ορίου μιας διαμόρφωσης όπου η αναπαραγωγή δεν επαρκεί για την απαιτούμενη απάντηση. Δεν εγγυάται τη μετάβαση σε νέα μορφή.\",\"Οντολογική στάση. Ανάδειξη του ορίου της προηγούμενης διαμόρφωσης, στο οποίο η αναπαραγωγή της δεν επαρκεί πλέον για την απαιτούμενη απάντηση. Δεν εγγυάται τη μετάβαση σε νέα μορφή.\"]]")
-          found = [0] * len(pairs)
+          pairs = [
+              ("Ο μεθοδολογικός μονοθεϊσμός απαιτεί τη συσχέτιση πεπερασμένους δεσμούς και υποχρεώσεις με ένα έσχατο Θεμέλιο.",
+               "Ο μεθοδολογικός μονοθεϊσμός απαιτεί τη συσχέτιση των πεπερασμένων δεσμών και υποχρεώσεων με ένα ενιαίο έσχατο Θεμέλιο."),
+              ("Μετά τον εντοπισμό περιορισμού μπορούν να αλλάξουν ανταλλαγή πληροφοριών, κατανομή αρμοδιοτήτων, προετοιμασία συμμετεχόντων και τρόποι ανάληψης συνεπειών.",
+               "Μετά τον εντοπισμό ενός περιορισμού μπορούν να τροποποιηθούν οι διαδικασίες ανταλλαγής πληροφοριών, η κατανομή αρμοδιοτήτων, η προετοιμασία των συμμετεχόντων και οι τρόποι ανάληψης των συνεπειών."),
+              ("Η ερμηνευτική τους ισχύς", "Η εξηγητική τους ισχύς"),
+              ("Οι διαφωνίες δείχνουν σταθερές και κατηγορίες που χρειάζονται αποσαφήνιση.",
+               "Οι αποκλίσεις θα δείξουν ποιες κατηγορίες εφαρμόζονται με συνέπεια και ποιες χρειάζονται αποσαφήνιση."),
+              ("Οι θέσεις ΧΤΧ πρέπει να παραπέμπονται στις παραπάνω πρωτογενείς πηγές· οι ερμηνείες της επισκόπησης μπορούν να παρατίθενται ως ερμηνείες.",
+               "Κατά την παράθεση των θέσεων του ΧΤΧ πρέπει να γίνεται παραπομπή στις παραπάνω πρωτογενείς πηγές· οι ερμηνείες της επισκόπησης μπορούν να παρατίθενται ως ερμηνείες."),
+              ("σημεία λειτουργίας χωρίς αντίστοιχο περιεχόμενο", "ενδείξεις λειτουργίας χωρίς αντίστοιχο περιεχόμενο"),
+              ("Ούτε η αντιστροφή πρέπει να γίνει κατηγορητήριο",
+               "Ούτε η αντιστροφή πρέπει να γίνει χαρακτηρισμός που εμπεριέχει κατηγορία"),
+              ("γίνεται δημιουργός προσωπικής απάντησης",
+               "γίνεται αυτουργός της προσωπικής του απάντησης"),
+          ]
+          for old, new in pairs:
+              occurrences = sum(p.text.count(old) for p in doc.paragraphs)
+              already = sum(p.text.count(new) for p in doc.paragraphs)
+              if occurrences == 0 and already != 1:
+                  raise RuntimeError(f"Unmatched correction in DOCX: {old}")
+              if occurrences > 1:
+                  raise RuntimeError(f"Nonunique correction in DOCX: {old}")
+          applied = 0
           for p in doc.paragraphs:
-              text = p.text
-              original = text
-              for i, (old, new) in enumerate(pairs):
-                  if old in text:
-                      found[i] += text.count(old)
-                      text = text.replace(old, new)
-              if text != original:
-                  # Keep paragraph styles, tabs, indentation, and numbering; preserve original first run
+              original = p.text
+              revised = original
+              for old, new in pairs:
+                  revised = revised.replace(old, new)
+              if revised != original:
+                  applied += 1
                   if p.runs:
-                      p.runs[0].text = text
+                      p.runs[0].text = revised
                       for run in p.runs[1:]:
                           run.text = ""
                   else:
-                      p.add_run(text)
-          missing = [pairs[i][0] for i, count in enumerate(found) if count == 0]
-          if missing:
-              raise RuntimeError(f"Unmatched corrections: {missing}")
-          if len(doc.paragraphs) != 214:
-              raise RuntimeError(f"Unexpected document structure: {len(doc.paragraphs)} paragraphs")
+                      p.add_run(revised)
+          assert len(doc.paragraphs) == 214, len(doc.paragraphs)
+          for old, new in pairs:
+              assert sum(p.text.count(old) for p in doc.paragraphs) == 0, old
+              assert sum(p.text.count(new) for p in doc.paragraphs) == 1, new
           doc.save(source)
-          print("Revised", sum(found), "occurrences in", len(doc.paragraphs), "paragraphs.")
+          print("Corrected paragraphs:", applied)
           PY
-          
-      - name: Regenerate matching Greek PDF
+      - name: Regenerate Greek PDF
         run: |
           mkdir -p /tmp/ctm-greek-pdf
           libreoffice -env:UserInstallation=file:///tmp/ctm-lo-profile --headless --convert-to pdf --outdir /tmp/ctm-greek-pdf docs/exposition/downloads/CTM_analysis_el.docx
           test -s /tmp/ctm-greek-pdf/CTM_analysis_el.pdf
           cp /tmp/ctm-greek-pdf/CTM_analysis_el.pdf docs/exposition/downloads/CTM_analysis_el.pdf
-      - name: Publish Greek downloads without changing their URLs
+      - name: Verify the PDF contains all eight corrected phrases
+        run: |
+          python - <<'PY'
+          from pypdf import PdfReader
+          text = "\n".join(p.extract_text() or "" for p in PdfReader("docs/exposition/downloads/CTM_analysis_el.pdf").pages)
+          for phrase in ["Ο μεθοδολογικός μονοθεϊσμός απαιτεί", "Η εξηγητική τους ισχύς",
+                         "ενδείξεις λειτουργίας", "αυτουργός της προσωπικής του απάντησης"]:
+              assert phrase in text, phrase
+          print("Verified", len(PdfReader("docs/exposition/downloads/CTM_analysis_el.pdf").pages), "PDF pages")
+          PY
+      - name: Publish corrected Greek Word and PDF at their permanent URLs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/exposition/downloads/CTM_analysis_el.docx docs/exposition/downloads/CTM_analysis_el.pdf
-          git diff --cached --exit-code && exit 0 || true
-          git commit -m "Sync Greek DOCX and PDF with corrected exposition"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update Greek DOCX and PDF with eight approved corrections"
+          git pull --rebase
           git push
