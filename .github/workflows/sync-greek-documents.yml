@@ -24,6 +24,7 @@ jobs:
           python -m pip install --quiet python-docx
       - name: Correct existing Greek DOCX
         run: |
+          python - <<'PY'
           from docx import Document
           from pathlib import Path
           import json
@@ -53,6 +54,7 @@ jobs:
               raise RuntimeError(f"Unexpected document structure: {len(doc.paragraphs)} paragraphs")
           doc.save(source)
           print("Revised", sum(found), "occurrences in", len(doc.paragraphs), "paragraphs.")
+          PY
           
       - name: Regenerate matching Greek PDF
         run: |
