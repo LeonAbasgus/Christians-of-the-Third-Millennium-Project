@@ -25,10 +25,12 @@ jobs:
           sudo apt-get install -y libreoffice-writer fonts-dejavu-core
           python -m pip install --quiet python-docx pypdf
       - name: Apply eight approved corrections to existing Greek Word document
+        id: corrections
         run: |
           python - <<'PY'
           from docx import Document
           from pathlib import Path
+          import os
           source = Path("docs/exposition/downloads/CTM_analysis_el.docx")
           doc = Document(source)
           pairs = [
@@ -72,16 +74,21 @@ jobs:
           for old, new in pairs:
               assert sum(p.text.count(old) for p in doc.paragraphs) == 0, old
               assert sum(p.text.count(new) for p in doc.paragraphs) == 1, new
-          doc.save(source)
+          if applied:
+              doc.save(source)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print("changed=" + str(bool(applied)).lower(), file=output)
           print("Corrected paragraphs:", applied)
           PY
       - name: Regenerate Greek PDF
+        if: steps.corrections.outputs.changed == 'true'
         run: |
           mkdir -p /tmp/ctm-greek-pdf
           libreoffice -env:UserInstallation=file:///tmp/ctm-lo-profile --headless --convert-to pdf --outdir /tmp/ctm-greek-pdf docs/exposition/downloads/CTM_analysis_el.docx
           test -s /tmp/ctm-greek-pdf/CTM_analysis_el.pdf
           cp /tmp/ctm-greek-pdf/CTM_analysis_el.pdf docs/exposition/downloads/CTM_analysis_el.pdf
       - name: Verify regenerated PDF structure and text
+        if: steps.corrections.outputs.changed == 'true'
         run: |
           python - <<'PY'
           from pypdf import PdfReader
@@ -95,6 +102,7 @@ jobs:
           print("PDF verified:", len(reader.pages), "pages,", pdf.stat().st_size, "bytes")
           PY
       - name: Publish corrected Greek Word and PDF at their permanent URLs
+        if: steps.corrections.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
