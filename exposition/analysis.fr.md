@@ -4,7 +4,7 @@ Exposé systématique et analyse critique des trois volumes du projet Aux chrét
 
 Édition du 14 novembre 2026.
 
-Traduction révisée par confrontation avec l’original russe le 29 novembre 2026.
+Traduction révisée par confrontation avec l’original russe le 3 décembre 2026.
 
 ## Introduction
 
@@ -26,7 +26,7 @@ Le projet part d’une question fonctionnelle sur l’Église : que rend possibl
 
 Le diagnostic initial de CTM concerne la perte d’initiative ontologique du christianisme : les mots, les rites et l’appartenance demeurent, tandis que les décisions effectives sont déterminées par d’autres fondements. Ainsi, la confiance professée en Dieu peut coexister avec une pratique dont le critère suprême est la conservation du statut ou l’évitement de la désapprobation. Cela n’autorise pas à préjuger de chaque croyant ou institution ; le diagnostic délimite un objet d’étude : l’écart entre ce qui est professé et ce qui est réalisé. [1, введение к «Опыту прикладной метафизики субъекта»]
 
-Le premier volume place la personne devant la question de ce à partir de quoi elle existe. Le deuxième précise comment l’existence reçue peut devenir un commencement propre. Le troisième examine la répartition de telles possibilités entre les participants à des relations et institutions concrètes. Travail spirituel personnel et analyse de l’organisation sociale sont donc liés : la possibilité de répondre dépend à la fois de la position de la personne et des conditions dans lesquelles elle doit agir.
+Le premier volume place la personne devant la question du fondement de son existence. Le deuxième précise comment l’existence reçue peut devenir un commencement propre. Le troisième examine la répartition de telles possibilités entre les participants à des relations et institutions concrètes. Travail spirituel personnel et analyse de l’organisation sociale sont donc liés : la possibilité de répondre dépend à la fois de la position de la personne et des conditions dans lesquelles elle doit agir.
 
 L’expression « métaphysique appliquée » désigne ce lien. Les présuppositions métaphysiques sont étudiées dans leur action : quelles possibilités elles ouvrent ou excluent, ce qu’elles permettent de reconnaître comme réel et quelle réponse elles rendent pensable. Le travail philosophique acquiert un sens pratique lorsque la personne peut découvrir sa propre présupposition et en examiner les conséquences.
 
@@ -74,7 +74,7 @@ Ne pas reconnaître le don ne permet pourtant pas de déclarer une personne dép
 
 ### La grâce et les limites de la vérification
 
-À la recherche d’une pneumatologie distingue l’analyse de l’architecture humaine de l’affirmation d’une action particulière de Dieu. Une compétence élevée, la capacité de corriger sa carte ou de prendre une initiative ne permettent pas de conclure à la vérité gracieuse d’une réponse. L’absence de preuve ne prouve pas l’absence de grâce, mais interdit de considérer le lien comme établi analytiquement. [3, «В поисках пневматологии», §17]
+L’article « À la recherche d’une pneumatologie » distingue l’analyse de l’architecture humaine de l’affirmation d’une action particulière de Dieu. Une compétence élevée, la capacité de corriger sa carte ou de prendre une initiative ne permettent pas d’établir qu’une réponse est vraie et relève de la grâce divine. L’absence de preuve ne prouve pas l’absence de grâce, mais interdit de considérer le lien comme établi analytiquement. [3, «В поисках пневматологии», §17]
 
 La grâce constitue ainsi le fondement théologique initial de la possibilité de répondre, tandis que la méthode étudie les propositions, actes et conditions accessibles au jugement humain. Ces niveaux sont liés, sans se remplacer.
 
@@ -82,11 +82,11 @@ La grâce constitue ainsi le fondement théologique initial de la possibilité d
 
 ### Trois sens de la dépendance
 
-L’être humain ne se commence pas lui-même. Son corps, sa langue, son histoire et ses relations précèdent son choix. Cette origine n’est pas un défaut à éliminer. La question apparaît lorsque les conditions reçues déterminent l’action si complètement que la personne reproduit seulement une orientation déjà faite, sans adopter à son égard une position propre. [2, «Генезис субъектности»]
+L’être humain ne se donne pas lui-même l’existence. Son corps, sa langue, son histoire et ses relations précèdent son choix. Cette origine n’est pas un défaut à éliminer. La question apparaît lorsque les conditions reçues déterminent l’action si complètement que la personne reproduit seulement une orientation déjà faite, sans adopter à son égard une position propre. [2, «Генезис субъектности»]
 
 Pour lire le corpus, il est utile de distinguer l’existence reçue, l’absence d’autorat propre et l’autorat non souverain. Dans le troisième cas, la personne répond elle-même sans être la source de son propre être. Accepter le conseil d’autrui peut ainsi devenir sa propre décision ; inventer indépendamment un acte inhabituel ne garantit inversement pas encore un autorat sensé.
 
-La fondation désigne le commencement d’une position de subjectalité : la personne prend en charge la question de ce à partir de quoi et en vue de quoi elle agit. La décolonisation de la personne concerne les façons dont les orientations d’autrui prennent la place du fondement ultime. Elle n’exige pas de détruire tous les liens hérités. L’héritage peut être reconnu, vérifié et assumé en responsabilité.
+La fondation désigne le commencement d’une position de subjectalité : la personne prend en charge la question de ce à partir de quoi et en vue de quoi elle agit. La décolonisation de la personne concerne les façons dont les orientations d’autrui prennent la place du fondement ultime. Elle n’exige pas de détruire tous les liens hérités. La personne peut reconnaître et examiner ce qu’elle reçoit en héritage et en assumer la responsabilité.
 
 ### La formulation radicale du premier volume
 
@@ -108,7 +108,7 @@ Le passage au Christ doit être présenté dans sa détermination chrétienne. D
 
 ### Le Logos et le fondement de la relation
 
-Dans le premier volume, le Logos relie la détermination de sens de la Réalité à la possibilité de communion. La relationalité close fait des participants leur mesure ultime réciproque. Dans la relationalité fondée, chacun peut reconnaître l’indépendance de la réponse d’autrui, parce que tous deux se rapportent à un Fondement dont aucun ne dispose. Dans la confession chrétienne, le Logos est le Fils de Dieu. Le monothéisme méthodologique demande de rapporter attachements et obligations finis à un unique Fondement ultime. Une pratique religieuse, un peuple ou une institution peuvent devenir idolâtriques lorsque leur forme présente est soustraite à l’examen et érigée en mesure définitive de la vérité. [1, «К онтологии Логоса»; 2, «Генезис субъектности», §5.3; 3, §150]
+Dans le premier volume, le Logos relie la détermination de sens de la Réalité à la possibilité de communion. La relationalité close fait des participants leur mesure ultime réciproque. Dans la relationalité fondée, chacun peut reconnaître l’indépendance de la réponse d’autrui, parce que tous deux se rapportent à un Fondement dont aucun ne dispose. Dans la confession chrétienne, le Logos est le Fils de Dieu. Le monothéisme méthodologique demande de rapporter attachements et obligations finis à un unique Fondement ultime. Une pratique religieuse, un peuple ou une institution peuvent devenir des objets d’idolâtrie lorsque leur forme présente est soustraite à l’examen et érigée en mesure définitive de la vérité. [1, «К онтологии Логоса»; 2, «Генезис субъектности», §5.3; 3, §150]
 
 *Examen critique.* Distinguer Réalité et carte fonde la possibilité de correction. L’expérience peut réfuter une attente ; les conséquences d’un acte peuvent révéler un lien absent de la carte. Sa fidélité dépend donc de ce qui dépasse son contenu présent. Passer au Logos comme Fondement personnel exige des prémisses supplémentaires. Il faut montrer pourquoi des critères corrigibles propres à certains domaines ne suffisent pas, pourquoi leur coordination demande un unique Fondement ultime et ce qui justifie de le reconnaître personnel. Le monothéisme méthodologique formule l’exigence d’unité ; la confession chrétienne nomme ce Fondement Logos. Relier ces étapes constitue un argument distinct qui reste à développer.
 
@@ -120,7 +120,7 @@ Le thème de l’image de Dieu relie la dignité humaine à la possibilité donn
 
 ### L’Incarnation, la Croix et la Résurrection
 
-Dans l’Incarnation, l’initiative divine entre dans l’histoire humaine. Dans la Passion, le Christ laisse le jugement humain avoir lieu et assume sur la Croix les conséquences réelles d’un verdict injuste. Le sérieux de la liberté humaine apparaît jusque dans une réponse fausse. En acceptant ce coût, le Christ révèle la mesure de la responsabilité envers la relation et préserve la liberté d’autrui. La Résurrection ouvre une plénitude que la constance humaine et la réussite historique ne peuvent produire. Ces événements donnent l’horizon chrétien de la subjectalité humaine. [2, «Эсхатологическая субъектность»; 3, §14]
+Dans l’Incarnation, l’initiative divine entre dans l’histoire humaine. Dans la Passion, le Christ laisse le jugement humain avoir lieu et assume sur la Croix les conséquences réelles d’un verdict injuste. Le sérieux de la liberté humaine apparaît jusque dans une réponse fausse. En acceptant ce coût, le Christ révèle la mesure de la responsabilité envers la relation et préserve la liberté d’autrui. La Résurrection ouvre une plénitude que la constance humaine et la réussite historique ne peuvent produire. Ces événements définissent l’horizon chrétien dans lequel est comprise la subjectalité humaine. [2, «Эсхатологическая субъектность»; 3, §14]
 
 ## 5 L’action et l’eschatologie personnelle
 
@@ -156,7 +156,7 @@ La formule EID × OS × subjectalité désigne l’interdépendance des dimensio
 
 ### La qualité de l’ontologie
 
-La qualité de l’ontologie est multidimensionnelle : ampleur de l’horizon, connexion des distinctions, capacité de soutenir la contradiction, manières d’agir, ouverture à la correction et rapport au Fondement. L’efficacité dans la poursuite d’un but n’en est qu’un aspect : le but peut être destructeur et le prix du succès reporté sur autrui. [2, «Качество онтологии»]
+La qualité de l’ontologie est multidimensionnelle : ampleur de l’horizon, connexion des distinctions, capacité à supporter la contradiction, manières d’agir, ouverture à la correction et rapport au Fondement. L’efficacité dans la réalisation d’un but fixé n’en est qu’un aspect : le but peut être destructeur et le prix du succès reporté sur autrui. [2, «Качество онтологии»]
 
 La situation limite du premier volume offre une manière de découvrir la qualité du rapport à la Réalité. Elle n’épuise pas le modèle développé du deuxième. Il faut aussi étudier les capacités quotidiennes d’apprendre, de maintenir des liens, d’assumer les conséquences, de distinguer les échelles et de rester ouvert à l’inconnu.
 
@@ -170,7 +170,7 @@ Ainsi, un employé peut comprendre qu’il faut arrêter une décision erronée 
 
 ## 7 Société et modernisation
 
-La Première Ontologie concerne la responsabilité immédiate dans des relations concrètes. La Deuxième concerne la responsabilité médiatisée par les fonctions sociales, rôles et institutions. La numérotation ne hiérarchise pas la valeur humaine. La proximité directe favorise le soin, mais aussi la pression ; l’institution protège l’inconnu, mais peut aussi dissimuler la responsabilité derrière la procédure. [2, «Модернизация»; 3, разд. IV]
+La Première Ontologie concerne la responsabilité immédiate dans des relations concrètes. La Deuxième concerne la responsabilité médiatisée par les fonctions sociales, rôles et institutions. La numérotation ne hiérarchise pas la valeur humaine. La proximité directe peut favoriser le soin, mais aussi la pression ; une institution peut protéger une personne inconnue, mais aussi dissimuler la responsabilité derrière la procédure. [2, «Модернизация»; 3, разд. IV]
 
 Le passage à la fonction sociale demande de distinguer personne et poste, sympathie et devoir, appartenance et compétence. Le juge doit examiner l’affaire d’un inconnu indépendamment de ses préférences. L’exercice de sa fonction ne doit pourtant pas rendre invisible la personne concrète affectée par sa décision.
 
@@ -180,15 +180,15 @@ CTM aborde la modernisation par la rencontre entre la complexification des fonct
 
 L’axe horizontal de la modernisation concerne les passages entre échelles et ontologies ; l’axe vertical, la qualité et la distribution de la subjectalité ; l’axe eschatologique, le rapport de la forme créée à sa propre limite. Une institution ne doit pas devenir la mesure ultime de l’être humain. [3, разд. IV, §54]
 
-Le premier volume aborde les rapports humains par la distinction entre relationalité close et fondée. Les participants peuvent-ils garder leur réponse propre si l’un s’attribue la place de fondement ultime pour l’autre ? La perspective chrétienne relie la participation à un Fondement commun n’appartenant à aucun. Le proclamer ne garantit pas des relations correspondantes : une institution peut invoquer Dieu tout en remplaçant l’autorat humain. [1, «Опыт прикладной метафизики субъекта», гл. 4]
+Le premier volume aborde les rapports humains par la distinction entre relationalité close et fondée. Les participants peuvent-ils garder leur réponse propre si l’un s’attribue la place de fondement ultime pour l’autre ? La perspective chrétienne relie la possibilité de participation à un Fondement commun qui n’appartient à aucun des participants. Le proclamer ne garantit pas des relations correspondantes : une institution peut invoquer Dieu tout en remplaçant l’autorat humain. [1, «Опыт прикладной метафизики субъекта», гл. 4]
 
-La subjectalité collective demande d’étudier comment une reconnaissance distribuée devient une décision commune, qui peut la corriger et qui en assume les conséquences. Le commun n’existe pas du seul fait que la direction parle au nom du collectif. Solvabilité et crédibilité ontologiques relient la prétention d’agir à la capacité réelle d’en assumer le coût et de mériter confiance. Ces concepts dépassent les ressources monétaires : temps, compétences, engagements et conditions de reproduction de l’action commune comptent aussi. [3, разд. VI– VIII]
+La subjectalité collective demande d’étudier comment une reconnaissance distribuée devient une décision commune, qui peut la corriger et qui en assume les conséquences. Le commun n’existe pas du seul fait que la direction parle au nom du collectif. Solvabilité et créditabilité ontologiques relient la prétention d’agir à la capacité réelle d’en assumer le coût et de mériter confiance. Ces concepts dépassent les ressources monétaires : temps, compétences, engagements et conditions de reproduction de l’action commune comptent aussi. [3, разд. VI– VIII]
 
 ### Le commun, la légitimité et le coût
 
 La réalité du commun, la crédibilité de sa représentation et le droit de formuler une exigence précise doivent être vérifiés séparément. Décider, corriger et assumer les conséquences peuvent relever de personnes différentes. L’étude établit donc qui a défini les options, qui pouvait contester et qui a réellement payé le prix. [3, разд. VII–VIII]
 
-La crédibilité ontologique exprime l’attente justifiée que promesse, action et responsabilité restent liées. La solvabilité caractérise la capacité d’assumer le coût réel d’une réponse. Le capital ontologique décrit les possibilités accumulées d’initiative crédible et de coopération ; le budget ontologique montre comment elles sont produites, dépensées et reproduites. [3, разд. VII]
+La créditabilité ontologique exprime l’attente justifiée que promesse, action et responsabilité restent liées. La solvabilité caractérise la capacité d’assumer le coût réel d’une réponse. Le capital ontologique décrit les possibilités accumulées d’initiative crédible et de coopération ; le budget ontologique montre comment elles sont produites, dépensées et reproduites. [3, разд. VII]
 
 ## 8 Le fonctionnement de l’analyse CTM
 
@@ -198,7 +198,7 @@ L’analyse CTM examine l’architecture de la réponse sans se satisfaire de l�
 
 On confronte ensuite déclaration et action. Qui remarque l’erreur ? Son signalement peut-il changer la décision ? Qui a le droit d’arrêter le processus ? Pouvoir d’agir et responsabilité des conséquences coïncident-ils ? Les réponses doivent reposer sur documents, observations et témoignages comparables, pas seulement sur les déclarations des participants.
 
-La topographie du sujet montre les porteurs et lieux de concentration des possibilités d’action. La topologie examine leurs liens : comment initiative, contestation ou responsabilité passent d’un participant à l’autre. L’analyse vectorielle ajoute la direction du changement temporel. Une activité ou mobilisation accrue peut accompagner une réduction de la possibilité de contester et de corriger. [3, разд. VIII–IX]
+La topographie subjectale montre les porteurs et lieux de concentration des possibilités d’action. La topologie examine leurs liens : comment initiative, contestation ou responsabilité passent d’un participant à l’autre. L’analyse vectorielle ajoute la direction du changement temporel. Une activité ou mobilisation accrue peut accompagner une réduction de la possibilité de contester et de corriger. [3, разд. VIII–IX]
 
 ### Le vecteur de la subjectalité
 
@@ -206,7 +206,7 @@ Le profil vectoriel décrit porteur, niveau et direction du changement, réparti
 
 ### Les modes de correspondance
 
-CTM distingue cinq régimes entre fonction déclarée et produite. Dans le régime authentique, la fonction est substantiellement accomplie. Le projectif crée une nouvelle architecture de possibilités. Le compensatoire permet à une capacité de combler ou masquer la déficience d’une autre. Le simulatif conserve les signes de la fonction sans contenu correspondant. L’inversionnel produit l’effet contraire à celui qui est annoncé. [3, §105]
+CTM distingue cinq modes de correspondance entre la fonction déclarée et la fonction effectivement produite. Dans le mode authentique, la fonction est substantiellement accomplie. Le mode projectif crée une nouvelle architecture de possibilités. Le mode compensatoire permet à une capacité de combler ou masquer la déficience d’une autre. Le mode simulatif conserve les signes de la fonction sans contenu correspondant. Le mode inversionnel produit l’effet contraire à celui qui est annoncé. [3, §105]
 
 La compensation n’est pas nécessairement nuisible : une mobilisation exceptionnelle temporaire peut soutenir une institution faible. Il faut en examiner coût, durée et conséquences. L’inversion ne doit pas non plus servir d’étiquette accusatrice : les liens produisant l’effet contraire doivent être démontrés.
 
@@ -228,7 +228,7 @@ Exemple pédagogique : une organisation déclare que ses employés peuvent signa
 
 Une conception possible définit les pouvoirs de révision, protège le signalement de bonne foi, enseigne la vérification des faits et répartit clairement les responsabilités. On examine si les signalements fondés influencent désormais l’action. Le nombre de formulaires ne prouve pas ce résultat. C’est une illustration des distinctions CTM, non le compte rendu d’une expérience déjà menée.
 
-Dans la formulation philosophique initiale, « Je suis » se déploie par l’examen de celui que la personne affirme être. On éprouve une prétention déterminée : est-elle réellement l’auteur de la décision ou s’attribue-t-elle un résultat tout fait ? Le critère de l’épreuve devient lui aussi une question. Une procédure ne l’élimine pas : elle présuppose ses propres fondements, qui doivent rester accessibles à l’examen. [1, «К онтологии Логоса»]
+Dans la formulation philosophique initiale, la question « Je suis » se déploie à travers l’examen des affirmations de la personne sur ce qu’elle est. On éprouve une prétention déterminée : est-elle réellement l’auteur de la décision ou s’attribue-t-elle un résultat tout fait ? Le critère de l’épreuve devient lui aussi une question. Une procédure ne l’élimine pas : elle présuppose ses propres fondements, qui doivent rester accessibles à l’examen. [1, «К онтологии Логоса»]
 
 La pratique personnelle peut partir d’un épisode : que s’est-il passé, qu’a-t-on reconnu possible, quelle présupposition a exclu d’autres réponses, quels moyens existaient réellement et qu’a-t-on fait ? On vérifie ensuite un jugement précis, par exemple : « Je ne pouvais pas refuser. » Découvrir la possibilité du refus ne prouve pas encore qu’il aurait été juste ou sûr ; cela éclaire plus précisément les fondements de sa décision.
 
@@ -236,7 +236,7 @@ La conception des conditions de liberté rencontre une limite : on peut transmet
 
 ## 10 L’Église et l’actualisation de la tradition
 
-Définir l’Église comme infrastructure de formation de l’eschatologie personnelle demande comment la vie ecclésiale aide la personne à devenir capable de répondre elle-même à Dieu. Cette infrastructure comprend expérience conservée, culte, sacrements, apprentissage, communion et pratique de responsabilité. L’examen fonctionnel s’inscrit dans une compréhension théologique de l’Église sans épuiser son mystère. [1, «Функционал Церкви»; 3, разд. XIII]
+Définir l’Église comme infrastructure de formation de l’eschatologie personnelle soulève la question de savoir comment la vie ecclésiale aide la personne à devenir capable de répondre elle-même à Dieu. Cette infrastructure comprend expérience conservée, culte, sacrements, apprentissage, communion et pratique de responsabilité. L’examen fonctionnel s’inscrit dans une compréhension théologique de l’Église sans épuiser son mystère. [1, «Функционал Церкви»; 3, разд. XIII]
 
 Il importe ici de distinguer la présence d’une forme ecclésiale et son actualisation dans la vie humaine. Effectifs, discipline et stabilité administrative montrent certains aspects de l’activité, sans attester à eux seuls la plénitude de la réponse chrétienne ni l’action de la grâce.
 
@@ -250,17 +250,17 @@ Dans la communication ecclésiale, l’expérience de la foi devient accessible 
 
 ## 11 La pneumatologie et les limites du modèle anthropologique
 
-À la recherche d’une pneumatologie examine comment l’architecture de la réponse s’éclaire par rapport à l’action une de la Trinité. La question est celle d’une conceptualisation spécifique de la dimension pneumatologique ; elle ne signifie pas que la grâce manquait aux fondements initiaux de CTM, puisque son statut figure dans la Condition d’interprétation du premier volume. [1; 3, «В поисках пневматологии», §§1–4, 18]
+L’article « À la recherche d’une pneumatologie » examine comment l’architecture de la réponse peut être comprise dans son rapport à l’unité de l’action de la Trinité. La question est celle d’une conceptualisation spécifique de la dimension pneumatologique ; elle ne signifie pas que la grâce manquait aux fondements initiaux de CTM, puisque son statut figure dans la Condition d’interprétation du premier volume. [1; 3, «В поисках пневматологии», §§1–4, 18]
 
-Des correspondances formelles sont proposées : la subjectalité se rapporte à l’aspect paternel du commencement et de l’autorat ; l’OS, à l’aspect filial et logosique de la distinction et de l’opération ; l’EID, partiellement à l’aspect pneumatologique de la présence. Elles ne répartissent pas l’être humain entre trois causes divines indépendantes. L’action une de la Trinité ne se divise pas en fonctions isolées. [3, «В поисках пневматологии», §§5–10]
+Des correspondances formelles sont proposées : la subjectalité se rapporte à l’aspect paternel du commencement et de l’autorat ; l’OS, à l’aspect filial et logosique de la distinction et de l’opération ; l’EID, partiellement à l’aspect pneumatologique de la présence. Elles ne répartissent pas l’être humain entre trois causes divines indépendantes. L’action de la Trinité est une et ne se divise pas en fonctions isolées. [3, «В поисках пневматологии», §§5–10]
 
 La dimension pneumatologique traverse toute l’architecture : ouverture, vivification du rapport à la vérité, guérison et possibilité de correction réelle. L’intensité de présence n’atteste pas seule la vérité : la peur ou une image fausse peuvent aussi accaparer entièrement l’attention.
 
 La grâce n’est pas insérée après coup entre Réalité et personne. Le paragraphe 14 affirme que Dieu donne et guérit la capacité d’agir sans déterminer à la place de la personne le contenu de sa réponse concrète. Le caractère reçu de cette capacité n’abolit donc ni l’autorat humain réel ni la responsabilité d’un acte faux ou destructeur. [3, «В поисках пневматологии», §14]
 
-L’article fixe lui-même la limite méthodologique : on ne diagnostique pas l’action de l’Esprit Saint par la compétence et l’initiative humaine ne certifie pas son origine divine. L’analogie trinitaire demeure une conceptualisation humaine à confronter à ses propres fondements théologiques. Vérifier le modèle ne signifie pas vérifier l’être de Dieu au moyen de ce modèle. [3, «В поисках пневматологии», §§17–19]
+L’article fixe lui-même la limite méthodologique : la compétence ne suffit pas à établir l’action de l’Esprit Saint, et la seule existence d’une initiative humaine n’en certifie pas l’origine divine. L’analogie trinitaire demeure une conceptualisation humaine à confronter à ses propres fondements théologiques. La vérifiabilité du modèle n’implique pas que ce modèle permette de vérifier l’existence de Dieu. [3, «В поисках пневматологии», §§17–19]
 
-Les correspondances trinitaires se lisent à la lumière de la confession chrétienne déjà reçue. Leur force explicative dépend de leur précision à respecter l’unité de l’action divine et la distinction entre architecture humaine et Fondement théologique. [3, «В поисках пневматологии», §§5–10, 17–19]
+Les correspondances trinitaires se lisent à la lumière de la confession chrétienne déjà reçue. Leur force explicative dépend de la précision avec laquelle elles prennent en compte l’unité de l’action divine et la distinction entre l’architecture humaine et son Fondement théologique. [3, «В поисках пневматологии», §§5–10, 17–19]
 
 ## 12 Analyse critique
 
@@ -326,11 +326,11 @@ Fondation. Commencement de la position de subjectalité et responsabilité des f
 
 Décolonisation de la personne. Reconnaissance et dépassement des orientations externes qui remplacent la position propre. Elle ne demande pas de rejeter toute tradition ou aide.
 
-Tension ontologique. Dans le premier volume, tension entre existence et prétention à son fondement, appelant une réponse propre. Irréductible au stress psychologique.
+Tension ontologique. Dans le premier volume, tension entre l’existence et la prétention à fonder cette existence, appelant une réponse propre. Irréductible au stress psychologique.
 
-Arrêt ontologique. Découverte de la limite d’une configuration dont la reproduction ne donne plus la réponse requise. Il ne garantit aucune transition.
+Arrêt ontologique. Découverte de la limite d’une configuration dont la reproduction ne donne plus la réponse requise. Il ne garantit pas le passage à une forme nouvelle.
 
-Réadressation ontologique. Renoncement à être le fondement ultime de son être, avec maintien de la responsabilité. Son contenu chrétien est la relation à Dieu-Logos.
+Réadressation ontologique. Renoncement à la prétention d’être le fondement ultime de son propre être, tout en conservant la responsabilité. Son contenu chrétien est la relation à Dieu-Logos.
 
 EID. Espace Iconique Dynamique : configuration de ce qui est présent au sujet comme réel et significatif.
 
@@ -348,11 +348,11 @@ Première et Deuxième Ontologies. Organisation de responsabilité immédiate et
 
 Traduction interontologique. Reconstruction des conditions permettant de comprendre et employer le contenu d’une ontologie dans une autre sans perdre les distinctions essentielles.
 
-Capacité du sujet. Capacité de maintenir rôles, ontologies, échelles et lignes de responsabilité différents sans perdre la connexion de sa réponse propre.
+Capacité subjectale. Capacité de maintenir ensemble des rôles, des ontologies, des échelles et des lignes de responsabilité différents sans perdre la cohérence de sa réponse propre.
 
-Topographie du sujet. Localisation des porteurs et prérogatives de réponse. La topologie du sujet décrit les liens entre reconnaissance, décision, acte, conséquences et correction.
+Topographie subjectale. Localisation des porteurs et prérogatives de réponse. La topologie subjectale décrit les liens entre reconnaissance, décision, acte, conséquences et correction.
 
-Crédibilité ontologique. Attente justifiée de cohérence entre promesse, action, vérification et responsabilité.
+Créditabilité ontologique. Attente justifiée de cohérence entre promesse, action, vérification et responsabilité.
 
 Capital et budget ontologiques. Possibilités accumulées d’initiative crédible et de coopération, et organisation de leur production, dépense et reproduction.
 
@@ -362,7 +362,7 @@ Solvabilité ontologique. Capacité d’assumer le coût réel d’une réponse 
 
 Foi comme compétence. Capacité stable de vivre et d’agir dans l’incertitude à partir du rapport à Dieu et à la vérité reconnue, avec responsabilité et possibilité de correction.
 
-Eschatologie personnelle. Rapport du devenir humain à l’horizon chrétien ultime, qui transforme la mesure du présent sans laisser une forme finie épuiser la personne.
+Eschatologie personnelle. Rapport du devenir humain à l’horizon chrétien ultime. Ce rapport transforme la mesure du présent et ne permet pas à une forme finie d’épuiser la personne.
 
 Grâce comme horizon donné. Éclaircissement de l’auteur sur la condition de possibilité de liberté, d’humanité et de réponse propre, donnée par le Dieu trinitaire personnel. Aucune procédure analytique ne la mesure.
 
@@ -372,9 +372,9 @@ Limite du jugement analytique. L’analyse de l’architecture humaine n’attes
 
 CTM étudie comment un être humain ayant reçu l’existence et la capacité d’agir devient auteur de sa réponse. La formulation philosophique examine le rapport à la Réalité et la limite de l’autofondation ; la théologique, la liberté donnée et son horizon chrétien ; la méthodologique, les conditions concrètes de reconnaissance, action, responsabilité et correction.
 
-L’application pratique part d’une question précise sur sa vie ou l’action commune. Qu’est-ce qui est reconnu réel ici ? Pourquoi ? Quelles possibilités sont accessibles ? Qui peut commencer et corriger ? Qui assume les conséquences ? Les réponses doivent être vérifiées et les changements proposés rapportés aux conditions effectives.
+L’application pratique part d’une question précise sur sa vie ou l’action commune. Qu’est-ce qui est reconnu réel ici ? Pourquoi ? Quelles possibilités sont accessibles ? Qui est en droit de prendre l’initiative et d’apporter des corrections ? Qui assume les conséquences ? Les réponses doivent être vérifiées et les changements proposés rapportés aux conditions effectives.
 
-Dans la perspective ecclésiale, ce travail vise l’appropriation et l’actualisation de l’expérience transmise. L’Église aide la personne à répondre à Dieu sans abolir son autorat. L’analyse découvre des obstacles et inadéquations, sans remplacer la réponse ni certifier définitivement l’action de la grâce. Préserver cette limite conditionne l’application de la méthode.
+Dans la perspective ecclésiale, ce travail vise l’appropriation et l’actualisation de l’expérience transmise. L’Église aide la personne à acquérir la capacité de répondre à Dieu sans abolir son autorat. L’analyse peut mettre au jour des obstacles et des inadéquations, sans remplacer la réponse ni certifier définitivement l’action de la grâce. Préserver cette limite conditionne l’application de la méthode.
 
 ## Sources et conventions de citation
 
@@ -384,7 +384,7 @@ Dans la perspective ecclésiale, ce travail vise l’appropriation et l’actual
 
 [3] Hiérodiacre Pantéléimon (Adzhindzhal). «Христианам третьего тысячелетия». Tome III, «Методология ХТТ-анализа». Les chiffres romains indiquent les sections de la méthodologie ; l’article pneumatologique a sa propre numérotation. [Texte russe et traductions du tome III](https://github.com/LeonAbasgus/Christians-of-the-Third-Millennium-III).
 
-[4] Éclaircissements de l’auteur : grâce comme horizon donné par le Dieu trinitaire personnel ; distinction entre dignité humaine et subjectalité personnelle acquise ; actualisation de la tradition ecclésiale et irréductibilité de la réponse propre. Ils sont utilisés comme explications de l’auteur, non comme citations littérales du corpus.
+[4] Éclaircissements de l’auteur : grâce comme horizon donné par le Dieu trinitaire personnel ; distinction entre dignité humaine et subjectalité personnelle acquise ; actualisation de la tradition ecclésiale et caractère indispensable de la réponse propre. Ils sont utilisés comme explications de l’auteur, non comme citations littérales du corpus.
 
 [Navigation du corpus](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/corpus/) · [Méta-document canonique](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/fr/) · [Versions linguistiques de l’exposé](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/exposition/).
 
