@@ -4,7 +4,7 @@ Systematische Darstellung und kritische Analyse der drei Bände des Projekts An 
 
 Fassung vom 14. November 2026.
 
-Am 29. November 2026 anhand des russischen Originals überarbeitete Übersetzung.
+Am 3. Dezember 2026 anhand des russischen Originals überarbeitete Übersetzung.
 
 ## Einleitung
 
@@ -16,7 +16,7 @@ In christlicher Perspektive hat die Fähigkeit zu antworten einen geschenkten Gr
 
 Die praktische Aufgabe von CDJ besteht in der Untersuchung der tatsächlichen Grundlagen von Handlungen und Institutionen. Die Methode fragt, was ein Mensch oder eine Organisation wahrnehmen kann, welche Handlungen verfügbar sind, wer Entscheidungen ändern darf und wer ihren Preis trägt. Sie umfasst auch die Gestaltung von Bedingungen, unter denen eine eigene Antwort vollziehbar wird. Doch weder Analytiker noch Seelsorger noch Führungskräfte können die Autorschaft eines anderen Menschen an dessen Stelle hervorbringen.
 
-Die drei Bände entfalten diese Problematik aus unterschiedlichen Perspektiven. Der erste formuliert die philosophische und theologische Frage nach dem menschlichen Dasein. Der zweite beschreibt Entstehung, Qualität und Entwicklung der Subjekthaftigkeit. Der dritte entwickelt ein Verfahren zur Analyse und Gestaltung subjekthafter Architekturen; der abschließende Aufsatz wendet sich der Pneumatologie und der Trinitätslehre zu. Ihr Zusammenhang ist Gegenstand dieser Übersicht.
+Die drei Bände entfalten diese Problematik aus unterschiedlichen Perspektiven. Der erste formuliert die philosophische und theologische Frage nach dem menschlichen Dasein. Der zweite beschreibt Entstehung, Qualität und Entwicklung der Subjekthaftigkeit. Der dritte entwickelt ein Verfahren zur Analyse und Gestaltung von Subjektarchitekturen; der abschließende Aufsatz wendet sich der Pneumatologie und der Trinitätslehre zu. Ihr Zusammenhang ist Gegenstand dieser Übersicht.
 
 Die Übersicht ist eine sekundäre Darstellung. Verweise beziehen sich auf die Titel von Kapiteln und Abschnitten des russischen Korpus; bei nummerierten Paragraphen wird die jeweilige Arbeit angegeben. Für diese Übersicht abgestimmte Erläuterungen des Autors sind eigens gekennzeichnet und werden nicht als Zitate aus den Bänden ausgegeben. Lehrbeispiele dienen der Veranschaulichung. Kritische Urteile sind in einem eigenen Abschnitt gesammelt und werden dem Autor von CDJ nicht zugeschrieben.
 
@@ -24,9 +24,9 @@ Die Übersicht ist eine sekundäre Darstellung. Verweise beziehen sich auf die T
 
 Das Projekt beginnt mit einer funktionalen Frage nach der Kirche: Was macht kirchliches Leben für den Menschen möglich? Diese Frage erfordert zu klären, welches Verständnis des Menschen das Christentum voraussetzt, worin seine Freiheit besteht und was es heißt, aus dem Glauben zu leben. Die Analyse kirchlicher Praxis führt deshalb zur Untersuchung der Grundlagen menschlichen Handelns. [1, «Функционал Церкви»]
 
-Die Ausgangsdiagnose von CDJ betrifft den Verlust ontologischer Initiative im Christentum. Gemeint ist eine Situation, in der christliche Worte, Riten und Zugehörigkeit erhalten bleiben, tatsächliche Entscheidungen aber von anderen Grundlagen bestimmt werden. So kann bekanntes Gottvertrauen mit einer Praxis zusammengehen, deren höchstes Kriterium Statuserhalt oder die Vermeidung von Missbilligung ist. Dies erlaubt kein Voraburteil über jeden Gläubigen oder jede Institution; die Diagnose bestimmt den Untersuchungsgegenstand: die Diskrepanz zwischen Bekenntnis und Verwirklichung. [1, введение к «Опыту прикладной метафизики субъекта»]
+Die Ausgangsdiagnose von CDJ betrifft den Verlust ontologischer Initiative im Christentum. Gemeint ist eine Situation, in der christliche Worte, Riten und Zugehörigkeit erhalten bleiben, tatsächliche Entscheidungen aber von anderen Grundlagen bestimmt werden. So kann bekundetes Gottvertrauen mit einer Praxis zusammengehen, deren höchstes Kriterium Statuserhalt oder die Vermeidung von Missbilligung ist. Dies erlaubt kein Voraburteil über jeden Gläubigen oder jede Institution; die Diagnose bestimmt den Untersuchungsgegenstand: die Diskrepanz zwischen Bekenntnis und Verwirklichung. [1, введение к «Опыту прикладной метафизики субъекта»]
 
-Der erste Band stellt den Menschen vor die Frage, woraus er existiert. Der zweite präzisiert, wie empfangenes Dasein zu einem eigenen Anfang werden kann. Der dritte untersucht die Verteilung der Möglichkeiten eines solchen Anfangs zwischen Beteiligten konkreter Beziehungen und Institutionen. Persönliche geistliche Arbeit und die Analyse gesellschaftlicher Ordnung hängen somit zusammen: Die Möglichkeit zu antworten hängt sowohl von der Position des Menschen als auch von den Bedingungen seines Handelns ab.
+Der erste Band stellt den Menschen vor die Frage, woraus er sein Dasein bezieht. Der zweite präzisiert, wie empfangenes Dasein zu einem eigenen Anfang werden kann. Der dritte untersucht die Verteilung der Möglichkeiten eines solchen Anfangs zwischen Beteiligten konkreter Beziehungen und Institutionen. Persönliche geistliche Arbeit und die Analyse gesellschaftlicher Ordnung hängen somit zusammen: Die Möglichkeit zu antworten hängt sowohl von der Position des Menschen als auch von den Bedingungen seines Handelns ab.
 
 Der Ausdruck „angewandte Metaphysik“ bezeichnet diesen Zusammenhang. Metaphysische Voraussetzungen werden in ihrer Wirkung untersucht: welche Möglichkeiten sie eröffnen oder ausschließen, was sie als wirklich anzuerkennen erlauben und welche Antwort sie denkbar machen. Philosophische Arbeit gewinnt praktischen Sinn, wenn ein Mensch die eigene Voraussetzung erkennen und ihre Folgen prüfen kann.
 
@@ -36,13 +36,13 @@ Der Ausdruck „angewandte Metaphysik“ bezeichnet diesen Zusammenhang. Metaphy
 
 CDJ geht von der Unterscheidung zwischen der Realität und ihrer menschlichen Karte aus. Die Realität geht einem bestimmten Akt ihres Verstehens voraus und wird durch ihn nicht ausgeschöpft. Die Karte ist ein Mittel der Orientierung: Sie enthält Vorstellungen vom Existierenden, von Kausalzusammenhängen, vom Bedeutsamen, Erlaubten und Möglichen. Ihre Begrenztheit macht sie nicht nutzlos, sondern verlangt Korrigierbarkeit. [1, «Опыт прикладной метафизики субъекта», гл. 1; 3, разд. II]
 
-Den Arbeitsunterschied zwischen Ontologie und Metaphysik formuliert der Autor so: „Ontologie ist das, was für mich wirklich ist. Metaphysik ist, warum ich es für wirklich halte.“ In der methodologischen Beschreibung umfasst die operative Ontologie auch die Organisation von Wahrnehmung und Handeln: wie etwas bedeutsam wird, welche Beziehungen anerkannt und welche Antworten zugelassen werden.
+Die für die Analyse verwendete Unterscheidung zwischen Ontologie und Metaphysik formuliert der Autor so: „Ontologie ist das, was für mich wirklich ist. Metaphysik ist, warum ich es für wirklich halte.“ In der methodologischen Beschreibung umfasst die wirkende Ontologie auch die Organisation von Wahrnehmung und Handeln: wie etwas bedeutsam wird, welche Beziehungen anerkannt und welche Antworten zugelassen werden.
 
 Angenommen, eine Führungskraft erklärt, in ihrer Einrichtung werde Initiative geschätzt. Wenn Mitarbeitervorschläge niemals Entscheidungen verändern und Widerspruch bestraft wird, weicht die tatsächliche Beziehungsordnung von dieser Beschreibung ab. CDJ untersucht die Diskrepanz selbst: welche Verfahren und Erwartungen sie reproduzieren, wer sie bemerkt und ob Korrektur möglich ist. Bewusste Lüge ist nur eine mögliche Erklärung; den Beteiligten kann die gewohnte Ordnung natürlich erscheinen.
 
 ### Anerkennung der Wahrheit
 
-Im ersten Band wird Wahrheit über die Bereitschaft betrachtet, von der erkannten Realität auszugehen. Einen Fehler zu sehen und deshalb das eigene Handeln zu ändern, sind verschiedene Ereignisse. Erkenntnis hat daher eine existenzielle Dimension: Ein wahres Urteil kann das Eingeständnis eigenen Unrechts, den Verzicht auf einen Vorteil oder die Übernahme von Verantwortung verlangen. [1, «Опыт прикладной метафизики субъекта», гл. 1, §§5–6]
+Im ersten Band wird Wahrheit über die Bereitschaft betrachtet, von der erkannten Realität auszugehen. Einen Fehler zu erkennen und bereit zu sein, deshalb das eigene Handeln zu ändern, sind zwei verschiedene Vorgänge. Erkenntnis hat daher eine existenzielle Dimension: Ein wahres Urteil kann das Eingeständnis eines eigenen Irrtums, den Verzicht auf einen Vorteil oder die Übernahme von Verantwortung verlangen. [1, «Опыт прикладной метафизики субъекта», гл. 1, §§5–6]
 
 Bei dieser Lesart muss die Bereitschaft, Folgen der Wahrheit anzunehmen, mit der Prüfung des Urteils selbst verbunden sein. Aufrichtigkeit und Entschlossenheit verbürgen seine Wahrheit nicht. Ein Mensch kann einer falschen Vorstellung mutig folgen. Die Unterscheidung zwischen Realität und Karte gilt deshalb sowohl für christliche Selbstbeschreibungen als auch für die Schlussfolgerungen des CDJ-Analytikers.
 
@@ -82,11 +82,11 @@ Gnade ist somit der ursprüngliche theologische Grund möglicher Antwort, währe
 
 ### Drei Bedeutungen von Abhängigkeit
 
-Der Mensch beginnt sich nicht selbst. Körper, Sprache, Geschichte und Beziehungen sind ihm vor seiner Wahl gegeben. Eine solche Herkunft ist kein zu beseitigender Mangel. Die Frage entsteht dort, wo die empfangenen Bedingungen das Handeln so vollständig bestimmen, dass der Mensch nur eine fertige Einstellung reproduziert und ihr gegenüber keine eigene Position einnimmt. [2, «Генезис субъектности»]
+Der Mensch gibt sich sein Dasein nicht selbst. Körper, Sprache, Geschichte und Beziehungen sind ihm vor seiner Wahl gegeben. Eine solche Herkunft ist kein zu beseitigender Mangel. Die Frage entsteht dort, wo die empfangenen Bedingungen das Handeln so vollständig bestimmen, dass der Mensch nur eine fertige Einstellung reproduziert und ihr gegenüber keine eigene Position einnimmt. [2, «Генезис субъектности»]
 
 Für die Lektüre sind Empfangenheit des Daseins, fehlende eigene Autorschaft und nicht souveräne Autorschaft zu unterscheiden. Im dritten Fall antwortet der Mensch selbst, obwohl er nicht Quelle seines eigenen Seins ist. So kann die Annahme fremden Rats eine eigene Entscheidung werden; die selbstständige Erfindung einer ungewöhnlichen Tat garantiert umgekehrt noch keine sinnvolle Autorschaft.
 
-Fundierung bezeichnet den Anfang einer subjekthaften Position: Der Mensch übernimmt die Frage, woraus und wofür er handelt. Die Dekolonisierung der Person betrifft die Weisen, in denen fremde Einstellungen die Stelle des letzten Grundes einnehmen. Sie verlangt nicht die Zerstörung aller überlieferten Bindungen. Überliefertes kann erkannt, geprüft und in Verantwortung übernommen werden.
+Fundierung bezeichnet den Anfang einer subjekthaften Position: Der Mensch stellt sich der Frage, auf welcher Grundlage und zu welchem Zweck er handelt, und übernimmt dafür Verantwortung. Die Dekolonisierung der Person betrifft die Weisen, in denen fremde Einstellungen die Stelle des letzten Grundes einnehmen. Sie verlangt nicht die Zerstörung aller überlieferten Bindungen. Überliefertes kann erkannt, geprüft und in Verantwortung übernommen werden.
 
 ### Die radikale Fragestellung des ersten Bandes
 
@@ -156,7 +156,7 @@ DIS × OS × Subjekthaftigkeit bezeichnet die wechselseitige Abhängigkeit diese
 
 ### Qualität der Ontologie
 
-Ontologiequalität ist mehrdimensional. Relevant sind Horizontweite, Verbundenheit der Unterscheidungen, Widerspruchsfähigkeit, Handlungsweisen, Korrekturoffenheit und Grundbezug. Effizienz bei der Zielerreichung ist nur ein Aspekt: Das Ziel kann zerstörerisch sein, der Erfolgspreis anderen aufgebürdet werden. [2, «Качество онтологии»]
+Ontologiequalität ist mehrdimensional. Relevant sind Horizontweite, Verbundenheit der Unterscheidungen, die Fähigkeit, Widersprüche auszuhalten, Handlungsweisen, Korrekturoffenheit und Grundbezug. Effektivität bei der Zielerreichung ist nur ein Aspekt: Das Ziel kann zerstörerisch sein, der Erfolgspreis anderen aufgebürdet werden. [2, «Качество онтологии»]
 
 Die Grenzsituation des ersten Bandes zeigt eine Möglichkeit, die Qualität des Realitätsbezugs zu erkennen. Sie erschöpft das entwickelte Modell des zweiten Bandes nicht. Auch alltägliches Lernen, Beziehungserhaltung, Folgenübernahme, Maßstabsunterscheidung und Offenheit für Unbekanntes sind zu untersuchen.
 
@@ -170,7 +170,7 @@ Ein Mitarbeiter kann beispielsweise die Notwendigkeit erkennen, eine Fehlentsche
 
 ## 7 Gesellschaft und Modernisierung
 
-Die Erste Ontologie betrifft unmittelbare Verantwortung in konkreten Beziehungen. Die Zweite betrifft durch gesellschaftliche Funktionen, Rollen und Institutionen vermittelte Verantwortung. Die Nummerierung ordnet keinen Menschenwert. Unmittelbare Nähe kann Fürsorge, aber auch Druck ermöglichen; eine Institution kann Fremde schützen, aber auch Verantwortung hinter Verfahren verbergen. [2, «Модернизация»; 3, разд. IV]
+Die Erste Ontologie betrifft unmittelbare Verantwortung in konkreten Beziehungen. Die Zweite betrifft durch gesellschaftliche Funktionen, Rollen und Institutionen vermittelte Verantwortung. Die Nummerierung legt keine Rangordnung des menschlichen Werts fest. Unmittelbare Nähe kann Fürsorge, aber auch Druck ermöglichen; eine Institution kann Fremde schützen, aber auch Verantwortung hinter Verfahren verbergen. [2, «Модернизация»; 3, разд. IV]
 
 Der Übergang zur gesellschaftlichen Funktion verlangt, Person und Amt, persönliche Sympathie und Pflicht, Zugehörigkeit und Kompetenz zu unterscheiden. Ein Richter muss den Fall eines Fremden unabhängig von persönlicher Neigung prüfen. Der Funktionsvollzug darf den konkret Betroffenen jedoch nicht unsichtbar machen.
 
@@ -182,19 +182,19 @@ Die horizontale Modernisierungsachse betrifft Übergänge zwischen Maßstäben u
 
 Der erste Band betrachtet menschliche Beziehungen durch die Unterscheidung geschlossener und gegründeter Relationalität. Können Beteiligte ihre eigene Antwort bewahren, wenn einer sich die Stellung des letzten Grundes für den anderen aneignet? Christlich wird Teilhabe mit einem gemeinsamen Grund verbunden, der keinem gehört. Sein Bekenntnis garantiert entsprechende Beziehungen noch nicht: Eine Institution kann sich auf Gott berufen und menschliche Autorschaft zugleich ersetzen. [1, «Опыт прикладной метафизики субъекта», гл. 4]
 
-Kollektive Subjekthaftigkeit verlangt zu untersuchen, wie verteiltes Erkennen zur gemeinsamen Entscheidung wird, wer sie korrigieren kann und wer die Folgen bezahlt. Das Gemeinsame entsteht nicht allein dadurch, dass die Leitung für das Kollektiv spricht. Ontologische Zahlungs- und Kreditfähigkeit verbinden Handlungsanspruch mit wirklicher Fähigkeit, seinen Preis zu tragen und Vertrauen zu verdienen. Sie sind nicht auf Geld beschränkt: Zeit, Kompetenzen, Verpflichtungen und die Reproduktionsbedingungen gemeinsamen Handelns zählen ebenfalls. [3, разд. VI– VIII]
+Kollektive Subjekthaftigkeit verlangt zu untersuchen, wie verteiltes Erkennen zur gemeinsamen Entscheidung wird, wer sie korrigieren kann und wer die Folgen bezahlt. Das Gemeinsame entsteht nicht allein dadurch, dass die Leitung für das Kollektiv spricht. Ontologische Zahlungsfähigkeit und Kreditwürdigkeit verbinden Handlungsanspruch mit wirklicher Fähigkeit, seinen Preis zu tragen und Vertrauen zu verdienen. Sie sind nicht auf Geld beschränkt: Zeit, Kompetenzen, Verpflichtungen und die Reproduktionsbedingungen gemeinsamen Handelns zählen ebenfalls. [3, разд. VI– VIII]
 
 ### Das Gemeinsame, Legitimität und Preis
 
 Die Realität des Gemeinsamen, die Glaubwürdigkeit seiner Vertretung und das Recht, eine bestimmte Forderung zu stellen, sind gesondert zu prüfen. Entscheidungsbefugnis, Korrekturmöglichkeit und Folgenpflicht können verschiedenen Menschen zukommen. Die Untersuchung ermittelt daher, wer verfügbare Optionen bestimmte, wer widersprechen konnte und wen der tatsächliche Preis traf. [3, разд. VII–VIII]
 
-Ontologische Kreditfähigkeit bezeichnet die begründete Erwartung, dass Versprechen, Handeln und Verantwortung verbunden bleiben. Zahlungsfähigkeit bezeichnet die Fähigkeit, den wirklichen Preis einer Antwort anzunehmen. Ontologisches Kapital sind angesammelte Möglichkeiten glaubwürdiger Initiative und Zusammenarbeit; das ontologische Budget zeigt ihre Produktion, Verausgabung und Reproduktion. [3, разд. VII]
+Ontologische Kreditwürdigkeit bezeichnet die begründete Erwartung, dass Versprechen, Handeln und Verantwortung verbunden bleiben. Zahlungsfähigkeit bezeichnet die Fähigkeit, den wirklichen Preis einer Antwort anzunehmen. Ontologisches Kapital sind angesammelte Möglichkeiten glaubwürdiger Initiative und Zusammenarbeit; das ontologische Budget zeigt ihre Produktion, Verausgabung und Reproduktion. [3, разд. VII]
 
 ## 8 Wie die CDJ-Analyse funktioniert
 
 ### Rekonstruktion der tatsächlichen Struktur
 
-CDJ-Analyse untersucht die Antwortarchitektur und begnügt sich nicht mit Selbstbeschreibungen. Zunächst wird der Fall begrenzt: Welche Organisation, Praxis oder Entscheidung wird über welchen Zeitraum, anhand welcher Materialien und hinsichtlich welcher Funktion untersucht? Danach werden tatsächliche Bedingungen, Beteiligtenkarten, verfügbare Operationen und die Verteilung der Subjekthaftigkeit rekonstruiert. [3, разд. X]
+CDJ-Analyse untersucht die Antwortarchitektur und begnügt sich nicht mit Selbstbeschreibungen. Zunächst wird der Fall begrenzt: Welche Organisation, Praxis oder Entscheidung wird über welchen Zeitraum, anhand welcher Materialien und hinsichtlich welcher Funktion untersucht? Danach werden die tatsächlichen Bedingungen, die Wirklichkeitskarten der Beteiligten, die verfügbaren Operationen und die Verteilung der Subjekthaftigkeit rekonstruiert. [3, разд. X]
 
 Dann werden Erklärung und Handlung verglichen. Wer bemerkt einen Fehler? Kann seine Mitteilung eine Entscheidung verändern? Wer darf den Prozess stoppen? Stimmen Handlungsmacht und Folgenverantwortung überein? Antworten müssen auf Dokumenten, Beobachtungen und vergleichbaren Zeugnissen beruhen, nicht allein auf Selbstaussagen.
 
@@ -214,7 +214,7 @@ Kompensation ist nicht notwendig schädlich: Vorübergehende Notmobilisierung ka
 
 Diskrepanzinformation weist auf die Unzulänglichkeit von Karte, Modell oder Handlungsbedingungen hin. Das Signal benötigt Deutung: Ein ungewöhnliches Ergebnis kann mehrere Ursachen haben. Die Analyse muss alternative Rekonstruktionen erwägen und angeben, welche Evidenz eine Revision verlangen würde. [3, разд. II и X]
 
-Das Prinzip fail-closed untersagt, eine Begründung oder Szenarioanwendung so fortzusetzen, als bestünden ihre notwendigen Bedingungen weiter, wenn dies nach relevantem Widerspruch nicht gezeigt ist. Es verbietet nicht automatisch jede Tätigkeit unter jeder Ungewissheit. Es verhindert, dass ein unbelegter Übergang unbemerkt als festgestellt gilt.
+Das Prinzip fail-closed untersagt, eine Begründung oder Szenarioanwendung so fortzusetzen, als bestünden ihre notwendigen Bedingungen weiter, wenn dies nach dem Auftreten einer relevanten Diskrepanz nicht nachgewiesen wurde. Es verbietet nicht automatisch jede Tätigkeit unter jeder Ungewissheit. Es verhindert, dass ein unbelegter Übergang unbemerkt als festgestellt gilt.
 
 Eine Untersuchung kann mit Ungewissheit enden. Fehlende ausreichende Bestätigung ist kein Beweis der Abwesenheit eines Phänomens. Analytische Rückverfolgbarkeit bewahrt den Weg vom Material zum Schluss; interanalytische Prüfung vergleicht Rekonstruktionen verschiedener Forscher. [3, разд. X–XII]
 
@@ -222,7 +222,7 @@ Eine Untersuchung kann mit Ungewissheit enden. Fehlende ausreichende Bestätigun
 
 Der positive Horizont von CDJ ist durch christliche Offenbarung gegeben: Das Projekt will das in Christus offenbarte Menschenverständnis ausdrücken und praktisch erschließbar machen. Eine konkrete Organisationsentscheidung erhält dadurch keinen Rang als Evangeliumsgebot. Zwischen theologischem Grund und institutioneller Ordnung ist eigenständige Analyse- und Projektierungsarbeit erforderlich.
 
-CDJ sieht den Übergang von Diagnose zu Projektierung vor. Nach der Ermittlung einer Beschränkung können Informationsaustausch, Befugnisverteilung, Vorbereitung der Beteiligten und Folgenübernahme verändert werden. Der Entwurf muss von konkreten Ressourcen und Beziehungen ausgehen; sein Ergebnis bleibt prüfbar. [3, разд. XI]
+CDJ sieht den Übergang von Diagnose zu Projektierung vor. Nach der Ermittlung einer Beschränkung können Informationsaustausch, Befugnisverteilung, Vorbereitung der Beteiligten und Folgenübernahme verändert werden. Der Entwurf muss von konkreten Ressourcen und Beziehungen ausgehen; sein Ergebnis muss überprüft werden. [3, разд. XI]
 
 Lehrbeispiel: Eine Organisation erklärt, Mitarbeiter dürften Fehler melden. Meldungen werden angenommen, die Führung wertet sie jedoch als illoyal; ein Entscheidungsrevisionsverfahren fehlt. Ein weiteres Rückmeldeformular genügt nicht. Zu klären ist, wer Meldungen prüft, ob dieser Beteiligte Entscheidungen ändern darf und welche Folgen für die meldende Person entstehen.
 
@@ -250,7 +250,7 @@ In kirchlicher Kommunikation wird Glaubenserfahrung durch Gottesdienst, Gemeinsc
 
 ## 11 Pneumatologie und die Grenzen des anthropologischen Modells
 
-Auf der Suche nach Pneumatologie untersucht, wie Antwortarchitektur im Verhältnis zum einen Wirken der Trinität begriffen werden kann. Es geht um die eigens begriffliche Erschließung der pneumatologischen Dimension. Dies bedeutet nicht, Gnade habe in den ursprünglichen CDJ-Grundlagen gefehlt: Ihr Status ist in der Interpretationsbedingung des ersten Bandes bereits angegeben. [1; 3, «В поисках пневматологии», §§1–4, 18]
+Auf der Suche nach Pneumatologie untersucht, wie Antwortarchitektur im Verhältnis zum einen Wirken der Trinität begriffen werden kann. Es geht um die ausdrückliche begriffliche Ausarbeitung der pneumatologischen Dimension. Dies bedeutet nicht, Gnade habe in den ursprünglichen CDJ-Grundlagen gefehlt: Ihr Status ist in der Interpretationsbedingung des ersten Bandes bereits angegeben. [1; 3, «В поисках пневматологии», §§1–4, 18]
 
 Formale Entsprechungen werden vorgeschlagen: Subjekthaftigkeit wird dem väterlichen Aspekt von Anfang und Autorschaft zugeordnet, OS dem sohnhaften, logoshaften Aspekt von Unterscheidung und Operation, DIS teilweise dem pneumatologischen Aspekt der Gegenwart. Sie teilen den Menschen nicht unter drei unabhängigen göttlichen Ursachen auf. Das eine Wirken der Trinität zerfällt nicht in isolierte Funktionen. [3, «В поисках пневматологии», §§5–10]
 
@@ -258,7 +258,7 @@ Die pneumatologische Dimension durchzieht die gesamte Architektur: Offenheit, Be
 
 Gnade wird nicht nachträglich zwischen Realität und Mensch eingeschoben. Paragraph 14 sagt ausdrücklich, dass Gott Handlungsfähigkeit schenkt und heilt, den Inhalt der konkreten Antwort aber nicht anstelle des Menschen bestimmt. Empfangenheit der Fähigkeit hebt weder wirkliche menschliche Autorschaft noch Verantwortung für falsches oder zerstörerisches Handeln auf. [3, «В поисках пневматологии», §14]
 
-Die methodologische Grenze steht im Aufsatz selbst: Kompetenz diagnostiziert kein Wirken des Heiligen Geistes, menschliche Initiative verbürgt keinen göttlichen Ursprung. Die trinitarische Analogie bleibt menschliche Begriffsbildung und muss ihren eigenen theologischen Grundlagen entsprechen. Modellprüfbarkeit bedeutet keine Prüfung des Seins Gottes durch das Modell. [3, «В поисках пневматологии», §§17–19]
+Die methodologische Grenze steht im Aufsatz selbst: Aus Kompetenz lässt sich das Wirken des Heiligen Geistes nicht diagnostizieren; menschliche Initiative belegt nicht schon ihren göttlichen Ursprung. Die trinitarische Analogie bleibt menschliche Begriffsbildung und ist auf ihre Übereinstimmung mit den eigenen theologischen Grundlagen zu prüfen. Modellprüfbarkeit bedeutet keine Prüfung des Seins Gottes durch das Modell. [3, «В поисках пневматологии», §§17–19]
 
 Trinitarische Entsprechungen werden im Licht des bereits angenommenen christlichen Bekenntnisses gelesen. Ihre Erklärungskraft hängt davon ab, wie genau sie die Einheit göttlichen Wirkens und die Unterscheidung zwischen menschlicher Architektur und ihrem theologischen Grund wahren. [3, «В поисках пневматологии», §§5–10, 17–19]
 
@@ -298,7 +298,7 @@ Naturwissenschaftliche Vergleiche, Zahlenillustrationen und kulturelle Verallgem
 
 Ebenso erklärt der Ursprung einer Intuition in persönlicher oder historischer Erfahrung eine Fragestellung, beweist aber keine allgemeingültige Antwort. Die Autorenbemerkung zur Entstehung des Begriffs ontologischer Spannung 1993 steht tatsächlich im ersten Band. Sie bezeugt seine Genese; andere Anwendungen benötigen eigenständige Prüfung. [1, «Опыт прикладной метафизики субъекта», гл. 2, авторская ремарка]
 
-Methodologisch ist die Untersuchung eines begrenzten Falls durch mehrere Forscher mit identischem Material produktiv. Differenzen zeigen stabile und klärungsbedürftige Kategorien. Der Vergleich mit einfacherer Erklärung bestimmt den Mehrwert subjekthafter Architekturanalyse. Eine Projektprüfung verlangt vorab festgelegte erwartete Veränderungen und Revisionsgründe.
+Methodologisch ist die Untersuchung eines begrenzten Falls durch mehrere Forscher mit identischem Material produktiv. Abweichungen werden zeigen, welche Kategorien konsistent angewendet werden und welche präzisiert werden müssen. Der Vergleich mit einer einfacheren Erklärung ermöglicht es, den zusätzlichen Beitrag der Analyse der Subjektarchitektur zu bestimmen. Eine Projektprüfung verlangt vorab festgelegte erwartete Veränderungen und Revisionsgründe.
 
 Eine vollständige Synergietheorie bleibt eine eigene Aufgabe, wie der pneumatologische Aufsatz anerkennt. Ihr Fehlen darf aber nicht zum behaupteten Fehlen von Gnade in CDJ werden. Zu benennen ist der konkrete Übergang, für den die bestehende Unterscheidung zwischen Fähigkeitsgabe und eigener Tat nicht genügt. [3, «В поисках пневматологии», §14]
 
@@ -312,7 +312,7 @@ Realität. Was durch menschliche Beschreibung nicht ausgeschöpft wird und deren
 
 Karte. Darstellungs- und Ordnungsweise der Erfahrung, durch die sich das Subjekt in der Wirklichkeit orientiert. Nicht mit der Realität identisch.
 
-Operative Ontologie. Tatsächliche Architektur dessen, was dem Subjekt als existent, bedeutsam, kausal verbunden und antwortfordernd zugänglich ist.
+Wirkende Ontologie. Tatsächliche Architektur dessen, was dem Subjekt als existent, bedeutsam, kausal verbunden und antwortfordernd zugänglich ist.
 
 Metaphysische Voraussetzungen. Gründe, kraft deren eine bestimmte Weltbeschreibung als wirklich angenommen wird und Handlungen bestimmt.
 
@@ -326,7 +326,7 @@ Fundierung. Anfang der subjekthaften Position und Verantwortungsübernahme für 
 
 Dekolonisierung der Person. Erkennen und Überwinden der Ersetzung eigener Position durch äußere Einstellungen. Kein Verzicht auf jede Tradition oder Hilfe.
 
-Ontologische Spannung. Im ersten Band Spannung zwischen Dasein und Anspruch auf dessen Grund, die eine eigene Antwort verlangt. Nicht auf psychischen Stress reduzierbar.
+Ontologische Spannung. Im ersten Band: Spannung zwischen dem Dasein und dem Anspruch, es zu begründen. Sie verlangt eine eigene Antwort und lässt sich nicht auf psychischen Stress reduzieren.
 
 Ontologischer Halt. Entdeckung einer Konfigurationsgrenze, an der bloße Reproduktion die nötige Antwort nicht mehr erbringt. Keine Übergangsgarantie.
 
@@ -338,7 +338,7 @@ OS. Betriebssystem: Weisen von Wahrnehmung und Auslegung, Projektierung und Ausf
 
 Szenariobuch. Regeln situativer Verbindung von DIS, OS und Subjekthaftigkeit zu einer Konfiguration verfügbarer Antwort. Sie bestimmen die Tat nicht unvermeidlich.
 
-Qualität der Ontologie. Fähigkeit, Realität zu halten, zu handeln, Grundlagen zu prüfen und eigene Antwort zu entwickeln. Weder bloße Effizienz noch Einzelkennzahl.
+Qualität der Ontologie. Fähigkeit, Realität zu halten, zu handeln, Grundlagen zu prüfen und eigene Antwort zu entwickeln. Nicht auf Effektivität oder eine einzelne Kennzahl reduzierbar.
 
 Diskrepanzinformation. Information, die Unzulänglichkeit von Karte, Modell, Instrument oder Antwortbedingungen aufdeckt. Sie bedarf der Auslegung.
 
@@ -352,7 +352,7 @@ Subjekthafte Kapazität. Fähigkeit, verschiedene Rollen, Ontologien, Maßstäbe
 
 Subjekttopographie. Verortung der Antwortträger und ihrer Befugnisse. Subjekttopologie beschreibt die Verbindung von Erkennen, Entscheidung, Handlung, Folgen und Korrektur.
 
-Ontologische Kreditfähigkeit. Begründete Erwartung der Verbundenheit von Versprechen, Handlung, Prüfung und Verantwortung.
+Ontologische Kreditwürdigkeit. Begründete Erwartung der Verbundenheit von Versprechen, Handlung, Prüfung und Verantwortung.
 
 Ontologisches Kapital und Budget. Angesammelte Möglichkeiten glaubwürdiger Initiative und Kooperation sowie die Ordnung ihrer Produktion, Verausgabung und Reproduktion.
 
@@ -362,11 +362,11 @@ Ontologische Zahlungsfähigkeit. Fähigkeit, den wirklichen Antwortpreis zu übe
 
 Glaube als Kompetenz. Beständige Fähigkeit, aus Gottesbeziehung und anerkannter Wahrheit unter Ungewissheit verantwortlich und korrigierbar zu leben und zu handeln.
 
-Personale Eschatologie. Verhältnis menschlichen Werdens zum letzten christlichen Horizont, der den Gegenwartsmaßstab verwandelt und verhindert, dass endliche Form die Person ausschöpft.
+Personale Eschatologie. Verhältnis des menschlichen Werdens zum letzten christlichen Horizont. Dieses Verhältnis verändert den Maßstab der Gegenwart und lässt nicht zu, dass eine endliche Form die Person ausschöpft.
 
 Gnade als geschenkter Horizont. Erläuterung des Autors zur Möglichkeitsbedingung von Freiheit, Menschlichkeit und eigener Antwort, geschenkt vom dreieinen personalen Gott. Nicht analytisch messbar.
 
-Grenze analytischen Urteils. Architekturanalyse verbürgt kein konkretes göttliches Wirken. Theologische Auslegung wird nicht zum Diagnoseverfahren. [3, «В поисках пневматологии», §17]
+Grenze analytischen Urteils. Die Analyse menschlicher Architektur verbürgt kein konkretes göttliches Wirken. Theologische Auslegung wird nicht zum Diagnoseverfahren. [3, «В поисках пневматологии», §17]
 
 ## Schluss
 

@@ -4,7 +4,7 @@ A systematic exposition and critical analysis of the three volumes of To Christi
 
 Edition of 14 November 2026.
 
-Translation revised against the Russian original on 29 November 2026.
+Translation revised against the Russian original on 3 December 2026.
 
 ## Introduction
 
@@ -26,7 +26,7 @@ The project begins with a functional question about the Church: what does church
 
 CTM’s initial diagnosis concerns Christianity’s loss of ontological initiative. Christian words, rites and belonging may remain while actual decisions are governed by other grounds. For example, professed trust in God may coexist with a practice in which preserving status or avoiding disapproval becomes the highest criterion. This does not justify prejudging every believer or institution; the diagnosis identifies the object of investigation: the discrepancy between what is professed and what is realized. [1, введение к «Опыту прикладной метафизики субъекта»]
 
-The first volume confronts the person with the question of that from which they exist. The second clarifies how received existence can become a beginning of one’s own. The third investigates the distribution of opportunities for such a beginning among participants in concrete relations and institutions. Personal spiritual work and the analysis of social arrangements are thus connected: the possibility of responding depends both on the person’s position and on the conditions in which they must act.
+The first volume asks the person what their existence is grounded in. The second clarifies how received existence can become a beginning of one’s own. The third investigates the distribution of opportunities for such a beginning among participants in concrete relations and institutions. Personal spiritual work and the analysis of social arrangements are thus connected: the possibility of responding depends both on the person’s position and on the conditions in which they must act.
 
 The name “applied metaphysics” expresses this connection. Metaphysical presuppositions are investigated in their operation: which possibilities they open, which they exclude, what they allow to be acknowledged as real and which response they make conceivable. Philosophical work acquires practical meaning when a person can identify their own presupposition and examine its consequences.
 
@@ -74,7 +74,7 @@ At the same time, failure to acknowledge the gift gives no grounds for declaring
 
 ### Grace and the Limits of Verification
 
-In In Search of Pneumatology, a boundary is drawn between analyzing human architecture and asserting a particular action of God. High competence, the ability to correct one’s map or to take initiative cannot establish the gracious truth of a response. The absence of such proof does not prove the absence of grace, but it prohibits treating the connection as analytically established. [3, «В поисках пневматологии», §17]
+The article “In Search of Pneumatology” draws a boundary between analyzing human architecture and asserting a particular action of God. High competence, the ability to correct one’s map or to take initiative cannot establish that a response is true and grounded in divine grace. The absence of such proof does not prove the absence of grace, but it prohibits treating the connection as analytically established. [3, «В поисках пневматологии», §17]
 
 Grace is thus the initial theological ground of the possibility of response, while the method examines propositions, actions and conditions accessible to human judgment. These levels are connected but do not replace each other.
 
@@ -82,11 +82,11 @@ Grace is thus the initial theological ground of the possibility of response, whi
 
 ### Three Meanings of Dependence
 
-The human being does not begin themselves. Body, language, history and relationships are given before choice. Such an origin is not a defect to be eliminated. The question arises when received conditions determine action so exhaustively that the person merely reproduces a ready-made orientation and takes no position of their own toward it. [2, «Генезис субъектности»]
+Human beings do not bring themselves into existence. Body, language, history and relationships are given before choice. Such an origin is not a defect to be eliminated. The question arises when received conditions determine action so exhaustively that the person merely reproduces a ready-made orientation and takes no position of their own toward it. [2, «Генезис субъектности»]
 
 When reading the corpus, it is useful to distinguish received existence, the absence of authorship of one’s own and non-sovereign authorship. In the third case, the person responds themselves without being the source of their own being. Accepting someone else’s advice, for example, can become one’s own decision; independently inventing an unusual act, conversely, does not yet guarantee meaningful authorship.
 
-Foundation designates the beginning of a position of subjecthood: a person assumes responsibility for the question of that from which and for the sake of which they act. Decolonization of the person concerns the ways in which others’ orientations occupy the place of ultimate ground. It does not require destroying all inherited ties. What is inherited can be recognized, examined and accepted in responsibility.
+Foundation designates the beginning of a position of subjecthood: a person takes on the question of the grounds and purposes of their actions. Decolonization of the person concerns the ways in which others’ orientations occupy the place of ultimate ground. It does not require destroying all inherited ties. A person can recognize and examine what they inherit and take responsibility for it.
 
 ### The Radical Formulation in Volume I
 
@@ -100,7 +100,7 @@ The second and third volumes describe authorship within received existence. Read
 
 ### Readdressing and the Cross
 
-Ontological readdressing means renouncing the attribution to one’s own “I” of the capacity to be the ultimate source of existence. In the Christian response, God the Logos is acknowledged as the Ground. The received character of life is accepted without eliminating personal identity or responsibility. [1, «К онтологии Логоса»]
+Ontological readdressing means renouncing the attribution to one’s own “I” of the capacity to be the ultimate source of existence. In the Christian response, God the Logos is acknowledged as the Ground. The received character of life is accepted without erasing the person’s name or responsibility. [1, «К онтологии Логоса»]
 
 The Cross reveals this relation in its ultimate form. In the author’s exposition, it is connected with fidelity to truth and humanity while relinquishing self-preservation as the highest criterion. It does not justify arbitrary suffering or equate submission to human authority with fidelity to God. The text itself distinguishes renunciation of ontological autonomy from the totalitarian dissolution of the person precisely through the preservation and increase of responsibility.
 
@@ -156,7 +156,7 @@ The formula DIS × OS × subjecthood designates the interdependence of the dimen
 
 ### Quality of Ontology
 
-The quality of ontology is multidimensional. Relevant factors include the breadth of the horizon, the connectedness of distinctions, the capacity to sustain contradiction, ways of acting, openness to correction and relation to the Ground. Efficiency in attaining a stated goal is only one aspect: the goal itself may be destructive, and the cost of success shifted onto others. [2, «Качество онтологии»]
+The quality of ontology is multidimensional. Relevant factors include the breadth of the horizon, the connectedness of distinctions, the capacity to sustain contradiction, ways of acting, openness to correction and relation to the Ground. Effectiveness in attaining a stated goal is only one aspect: the goal itself may be destructive, and the cost of success shifted onto others. [2, «Качество онтологии»]
 
 The first volume’s limit situation offers one way to discover the quality of a relation to Reality. It does not exhaust the second volume’s developed model. Everyday capacities to learn, sustain relations, accept consequences, distinguish scales and remain open to the unknown also require investigation.
 
@@ -194,7 +194,7 @@ Ontological creditworthiness expresses a justified expectation that promise, act
 
 ### Reconstructing the Actual Configuration
 
-CTM analysis investigates the architecture of response rather than accepting an object’s self-description. First the case must be delimited: which organization, practice or decision is being studied, over what period, using which materials and in relation to which function. Actual conditions, participants’ maps, available operations and the distribution of subjecthood are then reconstructed. [3, разд. X]
+CTM analysis investigates the architecture of response and does not rely solely on the object’s self-description. First the case must be delimited: which organization, practice or decision is being studied, over what period, using which materials and in relation to which function. Actual conditions, participants’ maps, available operations and the distribution of subjecthood are then reconstructed. [3, разд. X]
 
 Statement and action are then compared. Who notices an error? Can their report change a decision? Who has the right to stop the process? Does power to act coincide with responsibility for consequences? Answers must rest on documents, observations and comparable testimony rather than solely on participants’ declarations.
 
@@ -258,7 +258,7 @@ The pneumatological dimension runs through the entire architecture: openness, a 
 
 Grace is not inserted into the architecture as a late addition between Reality and the person. Paragraph 14 explicitly states that God gives and heals the capacity to act but does not determine the content of a particular response in the person’s place. The received character of capacity therefore eliminates neither the reality of human authorship nor responsibility for a false or destructive act. [3, «В поисках пневматологии», §14]
 
-The article itself establishes the methodological limit: competence cannot diagnose the Holy Spirit’s action, nor can human initiative certify its divine origin. The Trinitarian analogy remains a human conceptualization subject to examination for consistency with its own theological grounds. The model’s testability does not mean testing God’s existence through that model. [3, «В поисках пневматологии», §§17–19]
+The article itself establishes the methodological limit: competence alone does not establish that the Holy Spirit is at work, and human initiative does not certify its own divine origin. The Trinitarian analogy remains a human conceptualization subject to examination for consistency with its own theological grounds. The model’s testability does not mean testing God’s existence through that model. [3, «В поисках пневматологии», §§17–19]
 
 Trinitarian correspondences are read in light of the Christian confession already accepted. Their explanatory force depends on how precisely they respect the unity of divine action and the distinction between human architecture and its theological Ground. [3, «В поисках пневматологии», §§5–10, 17–19]
 
@@ -326,7 +326,7 @@ Foundation. The beginning of a position of subjecthood and acceptance of respons
 
 Decolonization of the person. Recognizing and overcoming ways in which an external orientation substitutes for one’s own position. It does not require rejecting every tradition or form of help.
 
-Ontological tension. In the first volume, tension between existence and the claim to its ground, calling for a response of one’s own. It is not reducible to psychological stress.
+Ontological tension. In the first volume, tension between existence and the claim to ground that existence, calling for a response of one’s own. It is not reducible to psychological stress.
 
 Ontological stop. Encountering the limit of a previous configuration, where its reproduction no longer yields the required response. It does not guarantee a transition to a new form.
 
@@ -338,7 +338,7 @@ OS. Operating System: modes of perception and interpretation, design and executi
 
 Scenario Book. Rules for situationally linking DIS, OS and subjecthood into a configuration of available response. They do not inevitably determine an act.
 
-Quality of ontology. A characterization of the capacity to hold Reality, act, examine grounds and develop a response of one’s own. It is not reducible to efficiency or a single measure.
+Quality of ontology. A characterization of the capacity to hold Reality, act, examine grounds and develop a response of one’s own. It is not reducible to effectiveness or a single measure.
 
 Mismatch information. Information revealing insufficiency in a map, model, instrument or conditions of response. It requires interpretation.
 
@@ -362,7 +362,7 @@ Ontological solvency. The capacity to bear a response’s actual cost instead of
 
 Faith as competence. The stable capacity to live and act from a relation to God and acknowledged truth under uncertainty while retaining responsibility and the possibility of correction.
 
-Personal eschatology. Human becoming’s relation to the ultimate Christian horizon, which transforms the measure of the present and prevents a finite form from exhausting the person.
+Personal eschatology. The relation of human becoming to the ultimate Christian horizon. This relation transforms the measure of the present and prevents a finite form from exhausting the person.
 
 Grace as a given horizon. An authorial clarification of the condition of possibility of freedom, humanity and a response of one’s own, granted by the Triune Personal God. It is not measured by an analytical procedure.
 
@@ -384,7 +384,7 @@ In the ecclesial perspective, this work aims at appropriating and actualizing tr
 
 [3] Hierodeacon Panteleimon (Adzhindzhal). «Христианам третьего тысячелетия». Volume III, «Методология ХТТ-анализа». Roman numerals designate sections of the methodology. In Search of Pneumatology has its own numbering. [Russian text and translations of Volume III](https://github.com/LeonAbasgus/Christians-of-the-Third-Millennium-III).
 
-[4] Authorial clarifications for the exposition of CTM: grace as a horizon granted by the Triune Personal God; the distinction between human dignity and attained personal subjecthood; actualization of ecclesial tradition and the irreducibility of a response of one’s own. Used as the author’s explanations rather than verbatim quotations from the corpus.
+[4] Authorial clarifications for the exposition of CTM: grace as a horizon granted by the Triune Personal God; the distinction between human dignity and attained personal subjecthood; actualization of ecclesial tradition and the indispensability of a response of one’s own. Used as the author’s explanations rather than verbatim quotations from the corpus.
 
 [Corpus navigation](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/corpus/) · [Canonical Meta-Document](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/en/) · [Language versions of the exposition](https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/exposition/).
 
