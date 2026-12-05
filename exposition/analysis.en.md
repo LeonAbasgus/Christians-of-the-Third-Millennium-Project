@@ -2,13 +2,15 @@
 
 A systematic exposition and critical analysis of the three volumes of To Christians of the Third Millennium by Hierodeacon Panteleimon (Leon Adzhindzhal).
 
-Edition of 14 November 2026.
+Edition of 5 December 2026.
 
-Translation revised against the Russian original on 3 December 2026.
+Translation revised against the Russian original on 5 December 2026.
 
 ## Introduction
 
 A person may know what should be done and still be unable to act in accordance with that knowledge. An institution may proclaim human independence while depriving people of the ability to object, make decisions and answer for them. A believer may observe prescriptions without understanding how church life becomes their own response to God. The project To Christians of the Third Millennium examines the connection between these difficulties.
+
+In CTM, faith is understood above all as a way of seeing, inseparably linked to a person’s relation to Reality and their actual participation in it. What a person is able to see determines the possibilities for their response; the experience of that relationship can, in turn, transform their very way of seeing. Church life is called to cultivate this way of seeing and this relationship: to help people discern God’s presence, see others and themselves, broaden their horizon and change the scale at which they consider things. CTM analysis examines what a subject sees and is capable of seeing, how their way of seeing relates to Reality and how this relationship is realized in their action, freedom and responsibility.
 
 Its subject is the conditions of human authorship. A person receives existence, language, culture and capacities before being able to choose anything. Yet this received character does not make every act a mere continuation of external influence. A response of one’s own is possible: a person discerns what is happening, initiates action, accepts its consequences and allows correction. CTM examines how such a response becomes possible, what impedes its realization and which forms of shared life support its development.
 

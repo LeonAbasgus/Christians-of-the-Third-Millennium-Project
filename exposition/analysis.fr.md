@@ -2,13 +2,15 @@
 
 Exposé systématique et analyse critique des trois volumes du projet Aux chrétiens du troisième millénaire du hiérodiacre Pantéléimon (Leon Adzhindzhal).
 
-Édition du 14 novembre 2026.
+Édition du 5 décembre 2026.
 
-Traduction révisée par confrontation avec l’original russe le 3 décembre 2026.
+Traduction révisée par confrontation avec l’original russe le 5 décembre 2026.
 
 ## Introduction
 
 Une personne peut savoir ce qu’il faut faire sans être capable d’agir conformément à ce savoir. Une institution peut proclamer l’autonomie de la personne tout en la privant de la possibilité de contester, de décider et de répondre de ses décisions. Un croyant peut observer des prescriptions sans comprendre comment la vie ecclésiale devient sa propre réponse à Dieu. Le projet Aux chrétiens du troisième millénaire étudie le lien entre ces difficultés.
+
+Dans le CTM, la foi est envisagée avant tout comme une manière de voir, indissociable du rapport de la personne à la Réalité et de sa participation effective à celle-ci. Ce qu’une personne est capable de voir détermine les possibilités de sa réponse ; l’expérience de ce rapport peut, à son tour, transformer la manière même de voir. La vie ecclésiale est appelée à former cette manière de voir et ce rapport : à aider la personne à discerner la présence de Dieu, à voir autrui et elle-même, à élargir son horizon et à changer l’échelle à laquelle elle considère les choses. L’analyse CTM étudie ce que le sujet voit et est capable de voir, comment sa manière de voir se rapporte à la Réalité et comment ce rapport se réalise dans son action, sa liberté et sa responsabilité.
 
 Son objet est constitué par les conditions de l’autorat humain. L’être humain reçoit l’existence, la langue, la culture et des capacités avant de pouvoir choisir quoi que ce soit. Ce caractère reçu ne réduit pourtant pas chacun de ses actes au prolongement d’une influence extérieure. Une réponse propre est possible : la personne discerne ce qui se passe, commence une action, en assume les conséquences et admet la correction. CTM examine comment une telle réponse devient possible, ce qui entrave sa réalisation et quelles formes de vie commune soutiennent son développement.
 

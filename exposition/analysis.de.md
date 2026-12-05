@@ -2,13 +2,15 @@
 
 Systematische Darstellung und kritische Analyse der drei Bände des Projekts An die Christen des dritten Jahrtausends von Hierodiakon Panteleimon (Leon Adzhindzhal).
 
-Fassung vom 14. November 2026.
+Fassung vom 5. Dezember 2026.
 
-Am 3. Dezember 2026 anhand des russischen Originals überarbeitete Übersetzung.
+Am 5. Dezember 2026 anhand des russischen Originals überarbeitete Übersetzung.
 
 ## Einleitung
 
 Ein Mensch kann wissen, was zu tun ist, und dennoch nicht entsprechend diesem Wissen handeln können. Eine Institution kann menschliche Selbstständigkeit verkünden und Menschen zugleich die Möglichkeit nehmen, zu widersprechen, Entscheidungen zu treffen und dafür einzustehen. Ein Gläubiger kann Vorschriften befolgen, ohne zu verstehen, wie das kirchliche Leben zu seiner eigenen Antwort an Gott wird. Das Projekt An die Christen des dritten Jahrtausends untersucht den Zusammenhang zwischen diesen Schwierigkeiten.
+
+Im CDJ-Projekt wird der Glaube vor allem als Sehen verstanden, das untrennbar mit dem Verhältnis des Menschen zur Realität und seiner tatsächlichen Teilhabe an ihr verbunden ist. Was ein Mensch zu sehen vermag, bestimmt die Möglichkeiten seiner Antwort; die Erfahrung dieses Verhältnisses kann wiederum das Sehen selbst verwandeln. Das kirchliche Leben ist dazu berufen, dieses Sehen und dieses Verhältnis zu formen: Es soll helfen, Gottes Gegenwart wahrzunehmen, den anderen Menschen und sich selbst zu sehen, den Horizont zu erweitern und den Maßstab der Betrachtung zu wechseln. Die CDJ-Analyse untersucht, was das Subjekt sieht und zu sehen vermag, wie sich sein Sehen zur Realität verhält und wie sich dieses Verhältnis in seinem Handeln, seiner Freiheit und seiner Verantwortung verwirklicht.
 
 Sein Gegenstand sind die Bedingungen menschlicher Autorschaft. Der Mensch empfängt Dasein, Sprache, Kultur und Fähigkeiten, bevor er etwas wählen kann. Diese Empfangenheit macht jedoch nicht jede seiner Handlungen zur bloßen Fortsetzung äußerer Einwirkungen. Eine eigene Antwort ist möglich: Der Mensch unterscheidet, was geschieht, beginnt zu handeln, übernimmt die Folgen und lässt Korrektur zu. CDJ untersucht, wie eine solche Antwort möglich wird, was ihrer Verwirklichung entgegensteht und welche Formen gemeinsamen Lebens ihre Entwicklung unterstützen.
 

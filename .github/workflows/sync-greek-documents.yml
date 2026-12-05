@@ -70,7 +70,8 @@ jobs:
                           run.text = ""
                   else:
                       p.add_run(revised)
-          assert len(doc.paragraphs) == 214, len(doc.paragraphs)
+          # Approved additions may increase the paragraph count.
+          assert len(doc.paragraphs) >= 214, len(doc.paragraphs)
           for old, new in pairs:
               assert sum(p.text.count(old) for p in doc.paragraphs) == 0, old
               assert sum(p.text.count(new) for p in doc.paragraphs) == 1, new
