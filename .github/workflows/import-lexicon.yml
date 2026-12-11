@@ -1,0 +1,36 @@
+name: Import verified CTM Lexicon 4.2
+on:
+  push:
+    branches: [lexicon-4.2]
+    paths: [ctm-lexicon-package.zip]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract the prepared archive
+        shell: bash
+        run: |
+          echo '7e5260a72818d0add5639206950e37d48c94f3026bc13a2ab7078ba64fe537c3  ctm-lexicon-package.zip' | sha256sum -c -
+          python - <<'PY'
+          import zipfile
+          from pathlib import PurePosixPath
+          with zipfile.ZipFile('ctm-lexicon-package.zip') as archive:
+              for item in archive.infolist():
+                  p=PurePosixPath(item.filename)
+                  assert not p.is_absolute() and '..' not in p.parts
+                  assert item.filename == 'LEXICON.md' or item.filename == 'tools/build_lexicon.py' or item.filename in ('tools/', 'docs/', 'docs/lexicon/', 'lexicon-source/') or item.filename.startswith(('docs/lexicon/', 'lexicon-source/')), item.filename
+              archive.extractall()
+          PY
+      - name: Validate sources and integrate navigation
+        run: |
+          python -m pip install python-docx
+          python tools/build_lexicon.py --no-pdf --integrate
+          git add docs/lexicon docs/_layouts docs/sitemap.xml docs/llms.txt lexicon-source tools/build_lexicon.py LEXICON.md
+          git rm ctm-lexicon-package.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Install CTM Lexicon 4.2 with three language versions"
+          git push origin HEAD:lexicon-4.2
