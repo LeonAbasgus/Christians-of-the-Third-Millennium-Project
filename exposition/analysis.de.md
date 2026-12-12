@@ -2,13 +2,15 @@
 
 Systematische Darstellung und kritische Analyse der drei Bände des Projekts An die Christen des dritten Jahrtausends von Hierodiakon Panteleimon (Leon Adzhindzhal).
 
-Fassung vom 5. Dezember 2026.
+Fassung vom 13. Dezember 2026.
 
 Am 5. Dezember 2026 anhand des russischen Originals überarbeitete Übersetzung.
 
 ## Einleitung
 
 Ein Mensch kann wissen, was zu tun ist, und dennoch nicht entsprechend diesem Wissen handeln können. Eine Institution kann menschliche Selbstständigkeit verkünden und Menschen zugleich die Möglichkeit nehmen, zu widersprechen, Entscheidungen zu treffen und dafür einzustehen. Ein Gläubiger kann Vorschriften befolgen, ohne zu verstehen, wie das kirchliche Leben zu seiner eigenen Antwort an Gott wird. Das Projekt An die Christen des dritten Jahrtausends untersucht den Zusammenhang zwischen diesen Schwierigkeiten.
+
+Aus philosophiegeschichtlicher Perspektive stellt CDJ den Versuch einer orthodoxen Antwort auf die Metaphysik dar, aus der die Reformation hervorging. Es geht weder um eine Polemik gegen den Protestantismus noch um eine Rückkehr zu vorreformatorischen Formen christlichen Lebens, sondern um eine alternative Lösung der grundlegenden Problematik menschlicher Subjekthaftigkeit auf der Grundlage der orthodoxen Offenbarung. Dabei nimmt CDJ die intellektuelle Erfahrung der nachfolgenden Jahrhunderte ernst. In diesem Sinne lässt sich das Projekt als Versuch charakterisieren, das Evangelium nach Marx, Freud und Einstein zu lesen.
 
 Im CDJ-Projekt wird der Glaube vor allem als Sehen verstanden, das untrennbar mit dem Verhältnis des Menschen zur Realität und seiner tatsächlichen Teilhabe an ihr verbunden ist. Was ein Mensch zu sehen vermag, bestimmt die Möglichkeiten seiner Antwort; die Erfahrung dieses Verhältnisses kann wiederum das Sehen selbst verwandeln. Das kirchliche Leben ist dazu berufen, dieses Sehen und dieses Verhältnis zu formen: Es soll helfen, Gottes Gegenwart wahrzunehmen, den anderen Menschen und sich selbst zu sehen, den Horizont zu erweitern und den Maßstab der Betrachtung zu wechseln. Die CDJ-Analyse untersucht, was das Subjekt sieht und zu sehen vermag, wie sich sein Sehen zur Realität verhält und wie sich dieses Verhältnis in seinem Handeln, seiner Freiheit und seiner Verantwortung verwirklicht.
 

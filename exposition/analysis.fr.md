@@ -2,13 +2,15 @@
 
 Exposé systématique et analyse critique des trois volumes du projet Aux chrétiens du troisième millénaire du hiérodiacre Pantéléimon (Leon Adzhindzhal).
 
-Édition du 5 décembre 2026.
+Édition du 13 décembre 2026.
 
 Traduction révisée par confrontation avec l’original russe le 5 décembre 2026.
 
 ## Introduction
 
 Une personne peut savoir ce qu’il faut faire sans être capable d’agir conformément à ce savoir. Une institution peut proclamer l’autonomie de la personne tout en la privant de la possibilité de contester, de décider et de répondre de ses décisions. Un croyant peut observer des prescriptions sans comprendre comment la vie ecclésiale devient sa propre réponse à Dieu. Le projet Aux chrétiens du troisième millénaire étudie le lien entre ces difficultés.
+
+Dans une perspective historico-philosophique, le CTM représente une tentative de réponse orthodoxe à la métaphysique qui a donné naissance à la Réforme. Il ne s’agit ni de polémiquer avec le protestantisme ni de revenir aux formes de vie chrétienne antérieures à la Réforme, mais d’apporter une réponse alternative à la problématique fondamentale de la subjectalité humaine sur le fondement de la Révélation orthodoxe. Le CTM prend en même temps au sérieux l’expérience intellectuelle des siècles suivants. En ce sens, le projet peut être caractérisé comme une tentative de lire l’Évangile après Marx, Freud et Einstein.
 
 Dans le CTM, la foi est envisagée avant tout comme une manière de voir, indissociable du rapport de la personne à la Réalité et de sa participation effective à celle-ci. Ce qu’une personne est capable de voir détermine les possibilités de sa réponse ; l’expérience de ce rapport peut, à son tour, transformer la manière même de voir. La vie ecclésiale est appelée à former cette manière de voir et ce rapport : à aider la personne à discerner la présence de Dieu, à voir autrui et elle-même, à élargir son horizon et à changer l’échelle à laquelle elle considère les choses. L’analyse CTM étudie ce que le sujet voit et est capable de voir, comment sa manière de voir se rapporte à la Réalité et comment ce rapport se réalise dans son action, sa liberté et sa responsabilité.
 
