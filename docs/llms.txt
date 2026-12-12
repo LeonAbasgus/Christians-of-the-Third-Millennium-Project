@@ -70,3 +70,8 @@ Deutsch: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Projec
 Français: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/exposition/fr/
 Ελληνικά: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/exposition/el/
 Српски: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/exposition/sr/
+
+## Lexicon 4.2
+- ru: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/lexicon/ru/
+- en: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/lexicon/en/
+- el: https://leonabasgus.github.io/Christians-of-the-Third-Millennium-Project/lexicon/el/
