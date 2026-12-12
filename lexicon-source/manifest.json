@@ -1,0 +1,17 @@
+{
+  "version": "4.2",
+  "revision_date": "2026-11-28",
+  "original_language": "ru",
+  "translation_languages": [
+    "en",
+    "el"
+  ],
+  "source": "Multilingual DOCX source collection; generated outputs must not be edited independently.",
+  "counts": {
+    "m": 1044,
+    "t": 263,
+    "c": 17,
+    "post": 25,
+    "editorial": 30
+  }
+}
