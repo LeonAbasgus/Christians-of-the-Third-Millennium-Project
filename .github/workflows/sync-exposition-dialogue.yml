@@ -1,0 +1,31 @@
+name: Synchronize exposition dialogue paragraph
+on:
+  push:
+    branches: [exposition-dialogue-2026-12-13]
+    paths:
+      - ".github/workflows/sync-exposition-dialogue.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install document tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-dejavu-core poppler-utils
+          python -m pip install --quiet python-docx
+      - name: Update and verify documents
+        run: python tools/sync_exposition_dialogue.py
+      - name: Commit verified documents to staging branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/exposition/downloads/CTM_analysis_*.docx docs/exposition/downloads/CTM_analysis_*.pdf
+          git commit -m "Synchronize dialogue paragraph in six Word and PDF editions"
+          git push
